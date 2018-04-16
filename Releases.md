@@ -1,0 +1,196 @@
+If you can't find the information about the BitCurator software you need on this page, check our [[FAQ]] or join the [//groups.google.com/forum/?fromgroups#!forum/bitcurator-users BitCurator Users listserv].
+
+## Current Release
+
+The default username ('''"bcadmin"''') and password ('''"bcadmin"''') are the same for both the Virtual Machine and the Live CD. You '''must''' change the password when deploying BitCurator on a dedicated host!
+
+[[File:File-2.png|48px|left|link=http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz]] [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz '''BitCurator Virtual Machine (Release 1.8.22)''']
+
+Directions on how to unpack and use the virtual machine using Oracle's virtualization software VirtualBox [[BitCurator Virtual Machine Install|here]]. If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
+
+[[File:Disk-9.png|48px|left|link=http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso]] [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso '''BitCurator ISO (Release 1.8.22)''']
+
+The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Visit [[BitCurator ISO installation|this page]] for more information.
+
+Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [//www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows with these instructions].
+
+## Technical Requirements
+
+'''BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with - at minimum - an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.'''
+
+The BitCurator VirtualBox image is distributed with a configuration file set to two processing cores and 2GB of RAM. Although it is '''not recommended''', you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
+
+For large disk images, data-intensive tasks, and simplified access to a range of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
+
+## Release Notes
+
+Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Planned (alpha or beta) releases may also be listed here. 
+
+'''Ubuntu 18.04LTS (Bionic) based releases:'''
+
+WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in production! Functionality may change significantly before the release of Ubuntu 18.04LTS.
+
+* [http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.tar.gz 2.0.0-beta5 VM] (April 15, 2018)
+* [http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.ISO 2.0.0-beta5 ISO] (April 15, 2018)
+
+'''Ubuntu 16.04LTS (Xenial) based releases:'''
+
+* [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz 1.8.22 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso 1.8.22 ISO] (April 15, 2018)
+* [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz 1.8.16 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso 1.8.16 ISO] (January 26, 2018)
+** BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
+** Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
+** Updated Bagger to 2.7.7
+** Kernel updates and security patches tracking Ubuntu 16.04.3
+** Support library version updates
+* 1.8.12 VM and ISO (August 25th, 2017)
+** Updates to core Ubuntu 16.04.3 (final Ubuntu 16.04LTS point release)
+** Support library version updates
+* 1.8.10 VM and ISO (August 3rd, 2017)
+* 1.8.6 VM and ISO (July 20th, 2017)
+* 1.8.2 VM and ISO (May 12th, 2017)
+* 1.8.0 VM and ISO (March 17th, 2017)
+** Launchers for Timothy Ryan Walsh's Brunnhilde and Richard Lehane's Siegfried (along with the tools themselves) are now included by default. They can be found in the "Forensics and Reporting" folder on the Desktop, or invoked directly from a terminal.
+** HFSExplorer updated to latest pre-release for Brunnhilde compatibility
+** Desktop folders have been renamed to more appropriately reflect the tools they encompass. "Imaging Tools" is now "Imaging and Recovery". "Forensics Tools" is now "Forensics and Reporting". "Accession Tools" is now "Packaging and Transfer".
+** nwipe (via DBAN) now included to simplify secure erasure of attached media
+** Updated Quickstart guide to reflect recent changes and tool organization. Legacy screenshots updated.
+** VirtualBox guest additions updated to 5.1.18 (VM only)
+** Various support library updates
+* 1.7.112 VM and ISO (March 16th, 2017)
+* 1.7.108 VM and ISO (March 11th, 2017)
+* 1.7.106 VM and ISO (March 10th, 2017)
+* 1.7.104 VM and ISO (February 25th, 2017)
+* 1.7.102 VM and ISO (January 28th, 2017)
+* 1.7.98 VM and ISO (December 22nd, 2016)
+* 1.7.92 VM and ISO (November 30th, 2016)
+* 1.7.90 VM and ISO (November 26th, 2016)
+* 1.7.84 VM and ISO (November 14th, 2016)
+* 1.7.82 VM and ISO (November 12th, 2016)
+* 1.7.74 VM and ISO (November 6th, 2016)
+* 1.7.62 VM and ISO (October 25th, 2016)
+* 1.7.40 VM and ISO] (October 5th, 2016)
+* 1.7.34 VM and ISO (August 27th, 2016)
+* 1.7.32 VM and ISO (August 26th, 2016)
+* 1.7.30 VM and ISO (August 17th, 2016)
+* 1.7.28 VM and ISO (August 5th, 2016)
+* 1.7.26 VM and ISO (July 23rd, 2016)
+* 1.7.22 VM and ISO (July 14th, 2016)
+** '''First Ubuntu 16.04 LTS based release'''
+** Improved support for modern storage devices (including SSDs)
+** Bagger to version 2.7.1
+** Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
+** Latest version of bagit-python (using GitHub sources) included
+** The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
+** Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug reports
+** FITS updated to 0.10.2
+** FIDO updated to 1.3.4
+** Updated VirtualBox Guest Additions to most recent (5.1.0)
+
+'''Ubuntu 16.04LTS (Xenial) based testing/pre-releases:'''
+
+* 1.7.16 VM and ISO (July 5th, 2016)
+* 1.7.14 VM and ISO (June 23rd, 2016)
+* 1.7.10 VM and ISO (June 22nd, 2016)
+* 1.7.6 VM and ISO (June 12th, 2016)
+* 1.7.4-Beta VM and ISO (June 9th, 2016)
+* 1.7.2-Beta VM and ISO (April 11th, 2016)
+* 1.7.0-Beta VM and ISO (April 5th, 2016)
+
+'''Ubuntu 14.04LTS (Trusty) based releases:'''
+
+* 1.6.22 VM and ISO (July 5th, 2016)
+* 1.6.18 VM and ISO (June 23rd, 2016)
+** Fixes an issue with read-only drive mounting where certain floppy and SCSI drives were not remounted properly
+** Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
+** Latest version of bagit-python (using GitHub sources) included
+** The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
+** Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug 
+* 1.6.12 VM and ISO (June 12th, 2016)
+* 1.6.10 VM and ISO (April 30th, 2016)
+* 1.6.8 VM and ISO (April 20th, 2016)
+* 1.6.6 VM and ISO (April 14th, 2016)
+* 1.6.4 VM and ISO (April 11th, 2016)
+* 1.6.2 VM and ISO (April 5th, 2016)
+* 1.6.0 VM and ISO (January 23rd, 2016)
+* 1.5.18 VM and ISO (December 24th, 2015)
+* 1.5.16 VM and ISO (December 12th, 2015)
+* 1.5.14 VM and ISO (November 23rd, 2015)
+* 1.5.12 VM and ISO (October 26th, 2015)
+* 1.5.11 VM and ISO (October 17th, 2015)
+* 1.5.9 VM and ISO (September 9th, 2015)
+* 1.5.8 VM and ISO (August 25th, 2015)
+* 1.5.7 VM and ISO (August 14th, 2015)
+* 1.5.5 VM and ISO (August 7th, 2015)
+* 1.5.1 VM and ISO (July 21, 2015)
+* 1.3.7 VM and ISO (May 31, 2015)
+* 1.3.5 VM and ISO (May 17, 2015)
+* 1.3.3 VM and ISO (April 1, 2015)
+* 1.3.1 VM and ISO (March 24, 2015)
+* 1.2.1 VM and ISO (December 31, 2014)
+** USB 3.0 device access (when installed as the host OS) restored
+** Startup services cleaned up
+** bulk_extractor rebuilt to accommodate Java update
+* 1.2.0 VM and ISO (December 28, 2014)
+** Weekly fstrim cron job disabled to prevent unwanted changes to the contents of SSDs
+** Devices are now mounted with the loop option by default
+** VirtualBox 4.3.20 updates
+** PREMIS report generation updates (improved event support and vocab fixes) in BitCurator reporting tool
+** ssdeep updated to 2.12 (corrects bugs in signature generation code and other updates from 2.10)
+** hashdb updated to 1.1.2
+** XlsxWriter updated to 0.6.4
+** Guymager updated to latest build of 0.7.4
+** DFXML libraries updated to latest GitHub sources
+** Removed unneeded OpenCL library preventing BitCurator from booting on certain systems
+** fixed a minor application launch issue with BEViewer
+** disktype added with patches for E01 and other disk image formats
+** Ubuntu core and kernel updates
+* 1.1.0 VM and ISO (October 30, 2014)
+** BitCurator Reporting Tool directory selection dialogue updated in Run All to prevent crash on first run
+** objectIdentifierType / Value entries in BitCurator PREMIS output fixed
+** VirtualBox guest additions updated to 4.3.18
+** FITS updated to 0.8.3
+** gnome-sushi included to preview various file formats (left-click on file and hit the space bar; preview pops up)
+** VLC newly included to play and examine metadata in A/V media files
+** TestDisk newly included (damaged/lost partition recovery)
+** PhotoRec newly included (damaged/lost file recovery)
+** Minor updates to Nautilus scripts (typo fixes)
+* 1.0.0 VM and ISO (September 23, 2014)
+** Improved version of the BitCurator Disk Image Access tool.
+* 0.9.22 VM and ISO (September 20, 2014)
+* 0.9.21 VM and ISO (September 16, 2014)
+* 0.9.20 VM and ISO (September 5, 2014)
+* 0.9.19 VM and ISO (August 28, 2014)
+* 0.9.18 VM and ISO (August 24, 2014)
+* 0.9.16 VM and ISO (August 3, 2014)
+* 0.9.13 VM and ISO (June 30, 2014)
+* 0.9.12 VM and ISO (June 11, 2014)
+* 0.9.9 VM and ISO (May 28, 2014)
+* 0.9.8 VM and ISO (May 21, 2014)
+* 0.9.7 VM and ISO (May 20, 2014)
+* 0.9.6 VM and ISO (May 17, 2014)
+* 0.9.4 VM and ISO (May 15, 2014)
+
+'''Ubuntu 12.04LTS based releases:'''
+
+* 0.8.4 VM and ISO (April 17, 2014) 
+* 0.8.0 VM and ISO (March 19, 2014) 
+* 0.7.6 VM and ISO (February 21, 2014) 
+* 0.7.4 VM and ISO (February 15, 2014) 
+* 0.7.0 VM and ISO (February 2, 2014) 
+* 0.6.4 VM and ISO (January 24, 2014) 
+* 0.6.2 VM and ISO (January 18, 2014) 
+* 0.5.8 VM and ISO (December 20, 2013) 
+* 0.5.6 VM and ISO (December 13, 2013) 
+* 0.5.0 VM and ISO (December 6, 2013) 
+* 0.4.4 VM and ISO (October 25, 2013) 
+* 0.4.2 VM and ISO (October 18, 2013) 
+* 0.4.0 VM and ISO (October 11, 2013) 
+* 0.3.5 VM and ISO (September 10, 2013) 
+* 0.3.4 VM and ISO (September 9, 2013)
+* 0.3.0 VM and ISO (July 23, 2013)
+* 0.3.0 VM and ISO Prerelease (July 19, 2013)
+* 0.2.7 VM and ISO (June 22, 2013)
+* 0.2.4 VM and ISO (May 10, 2013)
+* 0.2.3 VM and ISO (March 22, 2013)
+* 0.2.2 VM and ISO (March 19, 2013)
+(Pre-0.2.2 releases not shown)
