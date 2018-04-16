@@ -1,6 +1,6 @@
 **Looking for upcoming (beta) or past releases? Scroll down to "Release Notes" for all available releases**. If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
 
-## Current Release
+## [Current Release](#current-release)
 
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. You **must** change the password when deploying BitCurator on a dedicated host!
 
