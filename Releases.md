@@ -78,10 +78,6 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
   * '''First Ubuntu 16.04 LTS based release'''
   * Improved support for modern storage devices (including SSDs)
   * Bagger to version 2.7.1
-  * Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
-  * Latest version of bagit-python (using GitHub sources) included
-  * The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
-  * Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug reports
   * FITS updated to 0.10.2
   * FIDO updated to 1.3.4
   * Updated VirtualBox Guest Additions to most recent (5.1.0)
