@@ -8,7 +8,7 @@ The default username (**bcadmin**) and password (**bcadmin**) are the same for b
 
 Directions on how to unpack and use the virtual machine using Oracle's virtualization software VirtualBox [[BitCurator Virtual Machine Install|here]]. If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[[File:Disk-9.png|48px|left|link=http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso]] [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso '''BitCurator ISO (Release 1.8.22)''']
+[![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Disk-9.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) [**BitCurator ISO (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Visit [[BitCurator ISO installation|this page]] for more information.
 
@@ -16,9 +16,9 @@ Want to put BitCurator on a bootable USB stick? If you're using a Windows machin
 
 ## Technical Requirements
 
-'''BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with - at minimum - an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.'''
+**BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with - at minimum - an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.**
 
-The BitCurator VirtualBox image is distributed with a configuration file set to two processing cores and 2GB of RAM. Although it is '''not recommended''', you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
+The BitCurator VirtualBox image is distributed with a configuration file set to two processing cores and 2GB of RAM. Although it is **not recommended**, you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
 
 For large disk images, data-intensive tasks, and simplified access to a range of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
 
@@ -26,14 +26,14 @@ For large disk images, data-intensive tasks, and simplified access to a range of
 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Planned (alpha or beta) releases may also be listed here. 
 
-'''Ubuntu 18.04LTS (Bionic) based releases:'''
+**Ubuntu 18.04LTS (Bionic) based releases:**
 
 WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in production! Functionality may change significantly before the release of Ubuntu 18.04LTS.
 
-* [http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.tar.gz 2.0.0-beta5 VM] (April 15, 2018)
-* [http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.ISO 2.0.0-beta5 ISO] (April 15, 2018)
+* [BitCurator-2.0.0-beta5 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.tar.gz) (April 15, 2018)
+* [BitCurator-2.0.0-beta5 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.ISO) (April 15, 2018)
 
-'''Ubuntu 16.04LTS (Xenial) based releases:'''
+**Ubuntu 16.04LTS (Xenial) based releases:**
 
 * [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz 1.8.22 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso 1.8.22 ISO] (April 15, 2018)
 * [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz 1.8.16 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso 1.8.16 ISO] (January 26, 2018)
