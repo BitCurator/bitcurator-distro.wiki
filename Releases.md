@@ -12,7 +12,7 @@ If you wish to create your own virtual machine, or create a VM for another virtu
 
 [![ISO](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Disk-9.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) 
 
-[**BitCurator ISO (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) [**SHA256**] (http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso.sha256)
+[**BitCurator ISO (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) [**SHA256**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Visit [[BitCurator ISO installation|this page]] for more information.
 
