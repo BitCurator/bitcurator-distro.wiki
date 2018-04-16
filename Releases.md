@@ -35,8 +35,8 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
 
-* [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz 1.8.22 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso 1.8.22 ISO] (April 15, 2018)
-* [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz 1.8.16 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso 1.8.16 ISO] (January 26, 2018)
+* [1.8.22 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) and [1.8.22 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) (April 15, 2018)
+* [1.8.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz) and [1.8.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso) (January 26, 2018)
   * BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
   * Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
   * Updated Bagger to 2.7.7
@@ -75,18 +75,18 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 * 1.7.28 VM and ISO (August 5th, 2016)
 * 1.7.26 VM and ISO (July 23rd, 2016)
 * 1.7.22 VM and ISO (July 14th, 2016)
-** '''First Ubuntu 16.04 LTS based release'''
-** Improved support for modern storage devices (including SSDs)
-** Bagger to version 2.7.1
-** Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
-** Latest version of bagit-python (using GitHub sources) included
-** The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
-** Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug reports
-** FITS updated to 0.10.2
-** FIDO updated to 1.3.4
-** Updated VirtualBox Guest Additions to most recent (5.1.0)
+  * '''First Ubuntu 16.04 LTS based release'''
+  * Improved support for modern storage devices (including SSDs)
+  * Bagger to version 2.7.1
+  * Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
+  * Latest version of bagit-python (using GitHub sources) included
+  * The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
+  * Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug reports
+  * FITS updated to 0.10.2
+  * FIDO updated to 1.3.4
+  * Updated VirtualBox Guest Additions to most recent (5.1.0)
 
-'''Ubuntu 16.04LTS (Xenial) based testing/pre-releases:'''
+**Ubuntu 16.04LTS (Xenial) based testing/pre-releases:**
 
 * 1.7.16 VM and ISO (July 5th, 2016)
 * 1.7.14 VM and ISO (June 23rd, 2016)
@@ -96,15 +96,15 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 * 1.7.2-Beta VM and ISO (April 11th, 2016)
 * 1.7.0-Beta VM and ISO (April 5th, 2016)
 
-'''Ubuntu 14.04LTS (Trusty) based releases:'''
+**Ubuntu 14.04LTS (Trusty) based releases:**
 
 * 1.6.22 VM and ISO (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
-** Fixes an issue with read-only drive mounting where certain floppy and SCSI drives were not remounted properly
-** Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
-** Latest version of bagit-python (using GitHub sources) included
-** The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
-** Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug 
+  * Fixes an issue with read-only drive mounting where certain floppy and SCSI drives were not remounted properly
+  * Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
+  * Latest version of bagit-python (using GitHub sources) included
+  * The Sleuth Kit (TSK) libraries updated to improve NTFS volume handling, among many other fixes
+  * Ubuntu "hardinfo" package now linked in "Additional Tools" (appears as "System Profiler and Benchmark") to assist in responding to problems and bug 
 * 1.6.12 VM and ISO (June 12th, 2016)
 * 1.6.10 VM and ISO (April 30th, 2016)
 * 1.6.8 VM and ISO (April 20th, 2016)
@@ -127,35 +127,35 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 * 1.3.3 VM and ISO (April 1, 2015)
 * 1.3.1 VM and ISO (March 24, 2015)
 * 1.2.1 VM and ISO (December 31, 2014)
-** USB 3.0 device access (when installed as the host OS) restored
-** Startup services cleaned up
-** bulk_extractor rebuilt to accommodate Java update
+  * USB 3.0 device access (when installed as the host OS) restored
+  * Startup services cleaned up
+  * bulk_extractor rebuilt to accommodate Java update
 * 1.2.0 VM and ISO (December 28, 2014)
-** Weekly fstrim cron job disabled to prevent unwanted changes to the contents of SSDs
-** Devices are now mounted with the loop option by default
-** VirtualBox 4.3.20 updates
-** PREMIS report generation updates (improved event support and vocab fixes) in BitCurator reporting tool
-** ssdeep updated to 2.12 (corrects bugs in signature generation code and other updates from 2.10)
-** hashdb updated to 1.1.2
-** XlsxWriter updated to 0.6.4
-** Guymager updated to latest build of 0.7.4
-** DFXML libraries updated to latest GitHub sources
-** Removed unneeded OpenCL library preventing BitCurator from booting on certain systems
-** fixed a minor application launch issue with BEViewer
-** disktype added with patches for E01 and other disk image formats
-** Ubuntu core and kernel updates
+  * Weekly fstrim cron job disabled to prevent unwanted changes to the contents of SSDs
+  * Devices are now mounted with the loop option by default
+  * VirtualBox 4.3.20 updates
+  * PREMIS report generation updates (improved event support and vocab fixes) in BitCurator reporting tool
+  * ssdeep updated to 2.12 (corrects bugs in signature generation code and other updates from 2.10)
+  * hashdb updated to 1.1.2
+  * XlsxWriter updated to 0.6.4
+  * Guymager updated to latest build of 0.7.4
+  * DFXML libraries updated to latest GitHub sources
+  * Removed unneeded OpenCL library preventing BitCurator from booting on certain systems
+  * fixed a minor application launch issue with BEViewer
+  * disktype added with patches for E01 and other disk image formats
+  * Ubuntu core and kernel updates
 * 1.1.0 VM and ISO (October 30, 2014)
-** BitCurator Reporting Tool directory selection dialogue updated in Run All to prevent crash on first run
-** objectIdentifierType / Value entries in BitCurator PREMIS output fixed
-** VirtualBox guest additions updated to 4.3.18
-** FITS updated to 0.8.3
-** gnome-sushi included to preview various file formats (left-click on file and hit the space bar; preview pops up)
-** VLC newly included to play and examine metadata in A/V media files
-** TestDisk newly included (damaged/lost partition recovery)
-** PhotoRec newly included (damaged/lost file recovery)
-** Minor updates to Nautilus scripts (typo fixes)
+  * BitCurator Reporting Tool directory selection dialogue updated in Run All to prevent crash on first run
+  * objectIdentifierType / Value entries in BitCurator PREMIS output fixed
+  * VirtualBox guest additions updated to 4.3.18
+  * FITS updated to 0.8.3
+  * gnome-sushi included to preview various file formats (left-click on file and hit the space bar; preview pops up)
+  * VLC newly included to play and examine metadata in A/V media files
+  * TestDisk newly included (damaged/lost partition recovery)
+  * PhotoRec newly included (damaged/lost file recovery)
+  * Minor updates to Nautilus scripts (typo fixes)
 * 1.0.0 VM and ISO (September 23, 2014)
-** Improved version of the BitCurator Disk Image Access tool.
+  * Improved version of the BitCurator Disk Image Access tool.
 * 0.9.22 VM and ISO (September 20, 2014)
 * 0.9.21 VM and ISO (September 16, 2014)
 * 0.9.20 VM and ISO (September 5, 2014)
@@ -170,7 +170,7 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 * 0.9.6 VM and ISO (May 17, 2014)
 * 0.9.4 VM and ISO (May 15, 2014)
 
-'''Ubuntu 12.04LTS based releases:'''
+**Ubuntu 12.04LTS based releases:**
 
 * 0.8.4 VM and ISO (April 17, 2014) 
 * 0.8.0 VM and ISO (March 19, 2014) 
@@ -193,4 +193,5 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 * 0.2.4 VM and ISO (May 10, 2013)
 * 0.2.3 VM and ISO (March 22, 2013)
 * 0.2.2 VM and ISO (March 19, 2013)
+
 (Pre-0.2.2 releases not shown)
