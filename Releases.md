@@ -4,7 +4,7 @@ If you can't find the information about the BitCurator software you need on this
 
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. You **must** change the password when deploying BitCurator on a dedicated host!
 
-[![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) . [**BitCurator Virtual Machine (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz)
+[![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) [**BitCurator Virtual Machine (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz)
 
 Directions on how to unpack and use the virtual machine using Oracle's virtualization software VirtualBox [[BitCurator Virtual Machine Install|here]]. If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
