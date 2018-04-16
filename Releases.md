@@ -1,8 +1,10 @@
-If you can't find the information about the BitCurator software you need on this page, check our [[FAQ]] or join the [//groups.google.com/forum/?fromgroups#!forum/bitcurator-users BitCurator Users listserv].
+If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
 
 ## Current Release
 
-The default username ('''"bcadmin"''') and password ('''"bcadmin"''') are the same for both the Virtual Machine and the Live CD. You '''must''' change the password when deploying BitCurator on a dedicated host!
+The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. You **must** change the password when deploying BitCurator on a dedicated host!
+
+[![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz)
 
 [[File:File-2.png|48px|left|link=http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz]] [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz '''BitCurator Virtual Machine (Release 1.8.22)''']
 
