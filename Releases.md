@@ -21,6 +21,8 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 ***
 
+## [Quickstart Guide](#quickstart-guide)
+
 [![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
 
 [**BitCurator Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf)
