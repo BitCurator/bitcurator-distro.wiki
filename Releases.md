@@ -37,25 +37,25 @@ WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in 
 
 * [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz 1.8.22 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso 1.8.22 ISO] (April 15, 2018)
 * [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz 1.8.16 VM] and [http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso 1.8.16 ISO] (January 26, 2018)
-** BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
-** Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
-** Updated Bagger to 2.7.7
-** Kernel updates and security patches tracking Ubuntu 16.04.3
-** Support library version updates
+* * BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
+* * Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
+* * Updated Bagger to 2.7.7
+* * Kernel updates and security patches tracking Ubuntu 16.04.3
+* * Support library version updates
 * 1.8.12 VM and ISO (August 25th, 2017)
-** Updates to core Ubuntu 16.04.3 (final Ubuntu 16.04LTS point release)
-** Support library version updates
+* * Updates to core Ubuntu 16.04.3 (final Ubuntu 16.04LTS point release)
+* * Support library version updates
 * 1.8.10 VM and ISO (August 3rd, 2017)
 * 1.8.6 VM and ISO (July 20th, 2017)
 * 1.8.2 VM and ISO (May 12th, 2017)
 * 1.8.0 VM and ISO (March 17th, 2017)
-** Launchers for Timothy Ryan Walsh's Brunnhilde and Richard Lehane's Siegfried (along with the tools themselves) are now included by default. They can be found in the "Forensics and Reporting" folder on the Desktop, or invoked directly from a terminal.
-** HFSExplorer updated to latest pre-release for Brunnhilde compatibility
-** Desktop folders have been renamed to more appropriately reflect the tools they encompass. "Imaging Tools" is now "Imaging and Recovery". "Forensics Tools" is now "Forensics and Reporting". "Accession Tools" is now "Packaging and Transfer".
-** nwipe (via DBAN) now included to simplify secure erasure of attached media
-** Updated Quickstart guide to reflect recent changes and tool organization. Legacy screenshots updated.
-** VirtualBox guest additions updated to 5.1.18 (VM only)
-** Various support library updates
+* * Launchers for Timothy Ryan Walsh's Brunnhilde and Richard Lehane's Siegfried (along with the tools themselves) are now included by default. They can be found in the "Forensics and Reporting" folder on the Desktop, or invoked directly from a terminal.
+* * HFSExplorer updated to latest pre-release for Brunnhilde compatibility
+* * Desktop folders have been renamed to more appropriately reflect the tools they encompass. "Imaging Tools" is now "Imaging and Recovery". "Forensics Tools" is now "Forensics and Reporting". "Accession Tools" is now "Packaging and Transfer".
+* * nwipe (via DBAN) now included to simplify secure erasure of attached media
+* * Updated Quickstart guide to reflect recent changes and tool organization. Legacy screenshots updated.
+* * VirtualBox guest additions updated to 5.1.18 (VM only)
+* * Various support library updates
 * 1.7.112 VM and ISO (March 16th, 2017)
 * 1.7.108 VM and ISO (March 11th, 2017)
 * 1.7.106 VM and ISO (March 10th, 2017)
