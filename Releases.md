@@ -33,7 +33,7 @@ The BitCurator VirtualBox image is distributed with a configuration file set to 
 
 For large disk images, data-intensive tasks, and simplified access to a range of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
 
-[## Release Notes](#release-notes)
+## [Release Notes](#release-notes)
 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Planned (alpha or beta) releases may also be listed here. 
 
