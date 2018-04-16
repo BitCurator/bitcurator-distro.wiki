@@ -15,9 +15,7 @@ If you wish to create your own virtual machine, or create a VM for another virtu
 [**BitCurator ISO (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) 
 [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso.sha256)
 
-The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Visit [[BitCurator ISO installation|this page]] for more information.
-
-Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
+The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
 [![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
 
