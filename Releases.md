@@ -27,6 +27,8 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 [**BitCurator Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf)
 
+The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
+
 ## Technical Requirements
 
 **BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with - at minimum - an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.**
