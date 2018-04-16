@@ -8,6 +8,8 @@ The default username (**bcadmin**) and password (**bcadmin**) are the same for b
 
 [**BitCurator Virtual Machine (Release 1.8.22)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz.sha256)
 
+***
+
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
 [![ISO](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Disk-9.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) 
@@ -16,6 +18,8 @@ If you wish to create your own virtual machine, or create a VM for another virtu
 [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
+
+***
 
 [![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
 
