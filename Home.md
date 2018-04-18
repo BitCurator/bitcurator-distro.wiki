@@ -2,5 +2,5 @@ The **BitCurator Environment** is a Ubuntu-derived Linux distribution geared tow
 
 This is the Release wiki for the **BitCurator Environment**. Looking for the full BitCurator wiki? You can find it [https://wiki.bitcurator.net/](https://wiki.bitcurator.net/).
 
-[https://github.com/BitCurator/bitcurator-distro/wiki/Releases](Go to the Releases page to get the current version.)
+Go to the [Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases) page to download the current release.
 
