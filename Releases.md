@@ -43,10 +43,10 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
-WARNING! The 18.04LTS alpha releases are in-progress builds. Do not use them in production! Functionality may change significantly before the release of Ubuntu 18.04LTS.
+WARNING! The 18.04LTS releases are in-progress builds. Do not use them in production! Functionality may change significantly before the final 2.0.0 release.
 
-* [BitCurator-2.0.0-beta5 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.tar.gz) (April 15, 2018)
-* [BitCurator-2.0.0-beta5 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-beta5.iso) (April 15, 2018)
+* [BitCurator-2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) (June 18, 2018)
+* [BitCurator-2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
 * [BitCurator-2.x.x Quickstart Guide](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (April 15, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
