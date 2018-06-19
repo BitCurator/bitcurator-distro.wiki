@@ -47,6 +47,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 Note! "RC" indicates a Release Candidate. These builds may not be production-ready.
 
+* 2.0.0-RC1 VM and 2.0.0-RC1 ISO (June 19, 2018)
 * [2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) and [2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
