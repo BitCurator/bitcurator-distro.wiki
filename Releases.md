@@ -25,9 +25,9 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 [![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
 
-[**BitCurator Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Stable)
+[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Stable)
 
-[**BitCurator-2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Testing)
+[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Testing)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
