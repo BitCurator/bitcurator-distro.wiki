@@ -6,7 +6,7 @@ The default username (**bcadmin**) and password (**bcadmin**) are the same for b
 
 [![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) 
 
-[**BitCurator Virtual Machine (Release 1.8.26)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz.sha256)
+Stable: [**BitCurator Virtual Machine (Release 1.8.26)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz.sha256)
 
 ***
 
@@ -14,7 +14,7 @@ If you wish to create your own virtual machine, or create a VM for another virtu
 
 [![ISO](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Disk-9.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
 
-[**BitCurator ISO (Release 1.8.26)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
+Stable: [**BitCurator ISO (Release 1.8.26)**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
 [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
@@ -25,7 +25,9 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 [![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
 
-[**BitCurator Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf)
+Stable: [**BitCurator Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf)
+
+Testing: [**BitCurator-2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
@@ -43,11 +45,9 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
-WARNING! The 18.04LTS releases are in-progress builds. Do not use them in production! Functionality may change significantly before the final 2.0.0 release.
+Note! "RC" indicates a Release Candidate. These builds may not be production-ready.
 
-* [BitCurator-2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) (June 18, 2018)
-* [BitCurator-2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
-* [BitCurator-2.x.x Quickstart Guide](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (April 15, 2018)
+* [2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) and [2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
 
