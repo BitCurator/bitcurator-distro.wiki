@@ -112,7 +112,7 @@ Note! "RC" indicates a Release Candidate. These builds may not be production-rea
 
 **Ubuntu 14.04LTS (Trusty) based releases:**
 
-* 1.6.22 VM and ISO (July 5th, 2016)
+* [1.6.22 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.6.22.tar.gz) and [1.6.22 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.6.22.iso) (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
   * Fixes an issue with read-only drive mounting where certain floppy and SCSI drives were not remounted properly
   * Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
