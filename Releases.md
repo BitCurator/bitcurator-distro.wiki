@@ -184,7 +184,7 @@ Note! "RC" indicates a Release Candidate. These builds may not be production-rea
 * 0.9.6 VM and ISO (May 17, 2014)
 * 0.9.4 VM and ISO (May 15, 2014)
 
-**Ubuntu 12.04LTS based releases:**
+**Ubuntu 12.04LTS (Precise) based releases:**
 
 * 0.8.4 VM and ISO (April 17, 2014) 
 * 0.8.0 VM and ISO (March 19, 2014) 
