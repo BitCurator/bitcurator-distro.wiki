@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host! Links to both the Stable (for production) release and the Testing (latest build) release are included below.
+The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host! Links to both the Stable (for use in production) release and the Testing (latest build) release are included below.
 
 [![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) 
 
