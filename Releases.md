@@ -2,11 +2,12 @@
 
 ## [Current Release](#current-release)
 
-The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. You **must** change the password when deploying BitCurator on a dedicated host!
+The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host! Links to both the Stable (for production) release and the Testing (latest build) release are included below.
 
 [![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) 
 
 [**BitCurator Virtual Machine 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz.sha256) (Stable)
+[**BitCurator Virtual Machine 2.0.0-RC2**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz.sha256) (Testing)
 
 ***
 
@@ -16,6 +17,8 @@ If you wish to create your own virtual machine, or create a VM for another virtu
 
 [**BitCurator ISO 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
 [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso.sha256) (Stable)
+[**BitCurator ISO 2.0.0-RC2**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso.sha256) (Testing)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
@@ -47,7 +50,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 Note! "RC" indicates a Release Candidate. These builds may not be production-ready.
 
-* 2.0.0-RC2 VM and 2.0.0-RC2 ISO (June 19, 2018)
+* [2.0.0-RC2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) and [2.0.0-RC2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) (June 20, 2018)
 * [2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) and [2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
