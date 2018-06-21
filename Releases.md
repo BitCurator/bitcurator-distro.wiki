@@ -1,4 +1,4 @@
-**Looking for upcoming (beta) or past releases? Scroll down to "Release Notes" for all available releases**. If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
+**Looking for upcoming releases or older versions? Scroll down to "Release Notes" for all available releases**. If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
 
 ## [Current Release](#current-release)
 
