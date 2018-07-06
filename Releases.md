@@ -4,23 +4,19 @@
 
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host! Links to both the Stable (for use in production) release and the Testing (latest build) release are included below.
 
-[![VM](https://github.com/BitCurator/bitcurator-access/blob/master/resources/File-2.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) 
+[**BitCurator Virtual Machine 2.0.0-RC3**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz.sha256) (Latest)
 
 [**BitCurator Virtual Machine 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz.sha256) (Stable)
-
-[**BitCurator Virtual Machine 2.0.0-RC2**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz.sha256) (Testing)
 
 ***
 
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[![ISO](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Disk-9.png)](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
+[**BitCurator ISO 2.0.0-RC3**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso.sha256) (Latest)
 
 [**BitCurator ISO 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
 [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso.sha256) (Stable)
-
-[**BitCurator ISO 2.0.0-RC2**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso.sha256) (Testing)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
@@ -28,11 +24,9 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[![Quickstart](https://github.com/BitCurator/bitcurator-access/blob/master/resources/Book-2.png)](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) 
+[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Latest)
 
 [**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Stable)
-
-[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Testing)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
@@ -52,6 +46,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 Note! "RC" indicates a Release Candidate. These builds may not be production-ready.
 
+* [2.0.0-RC3 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) and [2.0.0-RC3 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) (July 6, 2018)
 * [2.0.0-RC2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) and [2.0.0-RC2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) (June 20, 2018)
 * [2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) and [2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
 
