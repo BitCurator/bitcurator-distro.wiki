@@ -44,7 +44,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
-Note! "RC" indicates a Release Candidate. These builds may not be production-ready.
+Note! "RC" indicates a Release Candidate. Release Candidates have been tested to function as documented in the Quickstart Guide, but may have minor environmental (look-and-feel) differences from a full release.
 
 * [2.0.0-RC3 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) and [2.0.0-RC3 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) (July 6, 2018)
 * [2.0.0-RC2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) and [2.0.0-RC2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) (June 20, 2018)
