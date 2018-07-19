@@ -48,13 +48,13 @@ Note! "RC" indicates a Release Candidate. Release Candidates have been tested to
 
 * [2.0.0-RC3 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) and [2.0.0-RC3 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) (July 6, 2018)
 * [2.0.0-RC2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) and [2.0.0-RC2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) (June 20, 2018)
-* [2.0.0-RC1 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.tar.gz) and [2.0.0-RC1 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC1.iso) (June 18, 2018)
+* 2.0.0-RC1 VM and ISO (June 18, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
 
 * [1.8.26 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) and [1.8.26 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) (June 2, 2018)
 * [1.8.22 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) and [1.8.22 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) (April 15, 2018)
-* [1.8.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.tar.gz) and [1.8.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.16.iso) (January 26, 2018)
+* 1.8.16 VM and ISO (January 26, 2018)
   * BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
   * Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
   * Updated Bagger to 2.7.7
@@ -110,9 +110,9 @@ Note! "RC" indicates a Release Candidate. Release Candidates have been tested to
 * 1.7.2-Beta VM and ISO (April 11th, 2016)
 * 1.7.0-Beta VM and ISO (April 5th, 2016)
 
-**Ubuntu 14.04LTS (Trusty) based releases:**
+**Ubuntu 14.04LTS (Trusty) based releases: [No longer available / supported]**
 
-* [1.6.22 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.6.22.tar.gz) and [1.6.22 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.6.22.iso) (July 5th, 2016)
+* 1.6.22 VM and ISO (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
   * Fixes an issue with read-only drive mounting where certain floppy and SCSI drives were not remounted properly
   * Now includes "dumpfloppy" (https://offog.org/code/dumpfloppy/) in "Imaging Tools"
@@ -184,7 +184,7 @@ Note! "RC" indicates a Release Candidate. Release Candidates have been tested to
 * 0.9.6 VM and ISO (May 17, 2014)
 * 0.9.4 VM and ISO (May 15, 2014)
 
-**Ubuntu 12.04LTS (Precise) based releases:**
+**Ubuntu 12.04LTS (Precise) based releases: [No longer available / supported]**
 
 * 0.8.4 VM and ISO (April 17, 2014) 
 * 0.8.0 VM and ISO (March 19, 2014) 
