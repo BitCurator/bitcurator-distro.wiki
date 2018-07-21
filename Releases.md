@@ -2,21 +2,16 @@
 
 ## [Current Release](#current-release)
 
-The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host! Links to both the Stable (for use in production) release and the Testing (latest build) release are included below.
+The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host!
 
-[**BitCurator Virtual Machine 2.0.0-RC3**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz.sha256) (Latest)
-
-[**BitCurator Virtual Machine 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz.sha256) (Stable)
+[**BitCurator Virtual Machine 2.0.0**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.tar.gz.sha256)
 
 ***
 
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[**BitCurator ISO 2.0.0-RC3**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso.sha256) (Latest)
-
-[**BitCurator ISO 1.8.26**](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso.sha256) (Stable)
+[**BitCurator ISO 2.0.0**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
@@ -24,15 +19,15 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Latest)
+[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Current)
 
-[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Stable)
+[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Pre-2.x.x releases)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
 ## Technical Requirements
 
-**BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with - at minimum - an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.**
+**BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.**
 
 The BitCurator VirtualBox image is distributed with a configuration file set to two processing cores and 2GB of RAM. Although it is **not recommended**, you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
 
@@ -44,10 +39,9 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
-Note! "RC" indicates a Release Candidate. Release Candidates have been tested to function as documented in the Quickstart Guide, but may have minor environmental (look-and-feel) differences from a full release.
-
+* [2.0.0 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.tar.gz) and [2.0.0 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.iso) (July 20, 2018)
 * [2.0.0-RC3 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) and [2.0.0-RC3 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) (July 6, 2018)
-* [2.0.0-RC2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.tar.gz) and [2.0.0-RC2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC2.iso) (June 20, 2018)
+* 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
 
 **Ubuntu 16.04LTS (Xenial) based releases:**
