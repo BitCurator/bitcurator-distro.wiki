@@ -40,6 +40,10 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
 * [2.0.0 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.tar.gz) and [2.0.0 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.iso) (July 20, 2018)
+  * First full 18.04LTS-based release
+  * Read-only mount mechanism now disabled on boot; automounts still disabled by default
+  * VM packaged with VirtualBox 5.2.16 guest extensions
+  * Various support library updates
 * [2.0.0-RC3 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.tar.gz) and [2.0.0-RC3 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0-RC3.iso) (July 6, 2018)
 * 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
@@ -47,7 +51,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 **Ubuntu 16.04LTS (Xenial) based releases:**
 
 * [1.8.26 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) and [1.8.26 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) (June 2, 2018)
-* [1.8.22 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.tar.gz) and [1.8.22 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.22.iso) (April 15, 2018)
+* 1.8.22 VM and ISO (April 15, 2018)
 * 1.8.16 VM and ISO (January 26, 2018)
   * BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
   * Updated xlsx outputs, now tracking current API for OpenPyXL 2.5.0
