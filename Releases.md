@@ -91,7 +91,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 1.7.28 VM and ISO (August 5th, 2016)
 * 1.7.26 VM and ISO (July 23rd, 2016)
 * 1.7.22 VM and ISO (July 14th, 2016)
-  * '''First Ubuntu 16.04 LTS based release'''
+  * First 16.04LTS-based release
   * Improved support for modern storage devices (including SSDs)
   * Bagger to version 2.7.1
   * FITS updated to 0.10.2
