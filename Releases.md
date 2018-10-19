@@ -21,7 +21,7 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 [**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Current)
 
-[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (Pre-2.x.x releases)
+[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (not actively supported)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
@@ -42,9 +42,9 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * [2.0.6 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.tar.gz) and [2.0.6 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.iso) (August 3, 2018)
   * Fixes fstab rewrite issue encountered during boots with read-only device mount management enabled
   * Read-only mount management now limited to USB devices
-* [2.0.2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.2.tar.gz) and [2.0.2 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.2.iso) (July 27, 2018)
+* 2.0.2 VM and ISO (July 27, 2018)
   * Fixes an issue related to DFXML toolset installs
-* [2.0.0 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.tar.gz) and [2.0.0 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.0.iso) (July 20, 2018)
+* 2.0.0 VM and ISO (July 20, 2018)
   * First full 18.04LTS-based release
   * Read-only mount mechanism now disabled on boot; automounts still disabled by default
   * VM packaged with VirtualBox 5.2.16 guest extensions
@@ -53,7 +53,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
 
-**Ubuntu 16.04LTS (Xenial) based releases:**
+**Ubuntu 16.04LTS (Xenial) based releases: [No longer supported; consider using the latest 2.X.X release above]**
 
 * [1.8.26 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) and [1.8.26 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) (June 2, 2018)
 * 1.8.22 VM and ISO (April 15, 2018)
@@ -113,7 +113,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 1.7.2-Beta VM and ISO (April 11th, 2016)
 * 1.7.0-Beta VM and ISO (April 5th, 2016)
 
-**Ubuntu 14.04LTS (Trusty) based releases: [No longer available / supported]**
+**Ubuntu 14.04LTS (Trusty) based releases: [No longer supported or distributed]**
 
 * 1.6.22 VM and ISO (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
