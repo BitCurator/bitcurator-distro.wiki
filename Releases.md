@@ -19,9 +19,9 @@ The ISO can be run as a live CD, or used to install BitCurator on a dedicated ma
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (Current)
+[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (current)
 
-[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (not actively supported)
+[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (legacy)
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing from the ISO) and help you get started with common tools in the environment.
 
@@ -35,7 +35,7 @@ For large disk images, data-intensive tasks, and simplified access to a range of
 
 ## [Release Notes](#release-notes)
 
-Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Planned (alpha or beta) releases may also be listed here. 
+Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
@@ -53,7 +53,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
 
-**Ubuntu 16.04LTS (Xenial) based releases: [No longer supported; consider using the latest 2.X.X release above]**
+**Ubuntu 16.04LTS (Xenial) based releases: [legacy]**
 
 * [1.8.26 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) and [1.8.26 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) (June 2, 2018)
 * 1.8.22 VM and ISO (April 15, 2018)
