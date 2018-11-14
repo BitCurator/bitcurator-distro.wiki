@@ -4,14 +4,14 @@
 
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host!
 
-[**BitCurator Virtual Machine 2.0.6**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.0.8**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.tar.gz.sha256)
 
 ***
 
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[**BitCurator ISO 2.0.6**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.iso.sha256)
+[**BitCurator ISO 2.0.8**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
@@ -27,9 +27,9 @@ The Quickstart Guide includes detailed instructions to assist you in setting up 
 
 ## Technical Requirements
 
-**BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 or AMD Ryzen 1700 (or better) processor, 16GB RAM, and a solid-state hard drive for the main OS.**
+**BitCurator should run on any hardware capable of running modern Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 or AMD Ryzen 1700 (or better) processor, minimum 16GB RAM, and a solid-state hard drive for the main OS.**
 
-The BitCurator VirtualBox image is distributed with a configuration file set to two processing cores and 2GB of RAM. Although it is **not recommended**, you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
+The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Although it is **not recommended**, you may be able to reduce the amount of RAM and number of processor cores to run the environment on older hardware.
 
 For large disk images, data-intensive tasks, and simplified access to a range of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
 
@@ -39,6 +39,10 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
+* [2.0.8 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.tar.gz) and [2.0.8 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.8.iso) (November 13, 2018)
+  * Sleuthkit to v4.6.4
+  * VirtualBox additions in VM to 5.2.22
+  * Kernel and package updates in base OS
 * [2.0.6 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.tar.gz) and [2.0.6 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.6.iso) (August 3, 2018)
   * Fixes fstab rewrite issue encountered during boots with read-only device mount management enabled
   * Read-only mount management now limited to USB devices
