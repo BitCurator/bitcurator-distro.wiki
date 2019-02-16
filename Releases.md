@@ -47,7 +47,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * Reverted nsrllookup to compatible version
   * Kernel, core OS, and security updates
   * VirtualBox 6.0.0 guest additions
-* [2.0.10 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.10.tar.gz) and [2.0.10 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.10.iso) (December 13, 2018)
+* 2.0.10 VM and ISO (December 13, 2018)
   * Reinstated ficlam script location for local user
   * Kernel, core OS, and security updates
   * Added command line reference sheet to documentation
