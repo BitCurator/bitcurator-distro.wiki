@@ -2,18 +2,16 @@
 
 ## [Current Release](#current-release)
 
-**3/8/2019 NOTICE: We recommend that you use the 2.0.12 release with VirtualBox 5.2.xx, as VirtualBox 6.0.0-6.0.4 currently exhibits significant performance issues on a wide range of hardware. The 2.0.14 release remains available in the list further below if you are not experiencing such issues.**
-
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host!
 
-[**BitCurator Virtual Machine 2.0.12**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.0.14**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz.sha256)
 
 ***
 
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[**BitCurator ISO 2.0.12**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.iso.sha256)
+[**BitCurator ISO 2.0.14**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
