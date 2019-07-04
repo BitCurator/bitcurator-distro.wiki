@@ -4,14 +4,14 @@
 
 The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host!
 
-[**BitCurator Virtual Machine 2.0.14**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.0.16**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz.sha256)
 
 ***
 
 If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
 
-[**BitCurator ISO 2.0.14**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso.sha256)
+[**BitCurator ISO 2.0.16**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) 
+[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso.sha256)
 
 The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
@@ -39,6 +39,9 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
+* [2.0.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) and [2.0.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) (July 3, 2019)
+  * Core OS, and security updates
+  * VirtualBox 6.0.8 guest additions
 * [2.0.14 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz) and [2.0.14 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso) (February 16, 2019)
   * HWE updates via Ubuntu, kernel to 4.18
   * Core OS, and security updates
