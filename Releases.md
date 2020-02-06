@@ -2,24 +2,25 @@
 
 ## [Current Release](#current-release)
 
-The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the Live CD. Change the password when deploying BitCurator on a dedicated host!
+The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the 
 
-[**BitCurator Virtual Machine 2.0.16**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.2.0**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.0.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.0.tar.gz.sha256)
 
 ***
 
-If you wish to create your own virtual machine, or create a VM for another virtualization platform, please use the ISO installation media below.
+If you wish to install BitCurator directly onto a host machine, follow the instructions in the README at the link below:
 
-[**BitCurator ISO 2.0.16**](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) 
-[[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso.sha256)
+[**BitCurator Distro Installer**](https://github.com/bitcurator/bitcurator-distro-installer) 
 
-The ISO can be run as a live CD, or used to install BitCurator on a dedicated machine. You can also create your own BitCurator virtual machine using the ISO image, or install BitCurator as as stand-alone operating system. Want to put BitCurator on a bootable USB stick? If you're using a Windows machine, download our ISO image and use Rufus [with these instructions](https://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
+Our latest installer conveniently configures any stock Ubuntu 18.04LTS install, with any requested user, to operate as a BitCurator environment. Need help installing Ubuntu first? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
 
 ***
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 2.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (current)
+[**BitCurator 2.2.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (current)
+
+[**BitCurator 2.0.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (legacy)
 
 [**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (legacy)
 
