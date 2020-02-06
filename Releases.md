@@ -2,9 +2,9 @@
 
 ## [Current Release](#current-release)
 
-The default username (**bcadmin**) and password (**bcadmin**) are the same for both the Virtual Machine and the 
-
 [**BitCurator Virtual Machine 2.2.0**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.0.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.0.tar.gz.sha256)
+
+The VM will autologin by default when started. The default user and password are both **bcadmin**.
 
 ***
 
