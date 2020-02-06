@@ -39,6 +39,17 @@ For large disk images, data-intensive tasks, and simplified access to a range of
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.0 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 5, 2020)
+  * Core OS and security updates
+  * VirtualBox 6.1.2 guest additions in VM
+  * First release of new installer; BitCurator no longer distributed as ISO respin
+  * Dropped all Python 2 packages, tools, and libraries with Python 2 dependencies (including legacy respin tools)
+  * Dropped pyExifToolGUI (see discontinued notice at https://github.com/hvdwolf/pyExifToolGUI)
+  * Dropped fslint (Python 2 dependency; still available from Ubuntu software center)
+  * Dropped cifs-utils (Python 2 dependency; still available from Ubuntu software center)
+  * Change language used in Guymager to reflect cultural heritage terminology (see https://github.com/BitCurator/bitcurator-distro-salt/pull/2)
+  * PyICU now installed via pip3
+  * Now log version info of git-retrieved software during install (see https://github.com/BitCurator/bitcurator-distro-bootstrap/issues/2)
 
 * [2.0.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) and [2.0.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) (July 3, 2019)
   * Core OS, and security updates
