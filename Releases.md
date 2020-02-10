@@ -38,6 +38,9 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. 2.2.0 and later releases are not distributed as an ISO; they can be installed using the installer linked in each release below.
 
+**Ubuntu 20.04LTS (Focal) based releases:**
+* Coming soon...
+
 **Ubuntu 18.04LTS (Bionic) based releases:**
 * [2.2.2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.2.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 9, 2020)
   * Install logging improvements, bitcurator-install.log moved to /var/log
