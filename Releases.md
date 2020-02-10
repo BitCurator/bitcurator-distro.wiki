@@ -20,11 +20,11 @@ Our latest installer conveniently configures any stock Ubuntu 18.04LTS install, 
 
 [**BitCurator 2.2.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (current)
 
+The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment.
+
 [**BitCurator 2.0.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (legacy)
 
 [**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (legacy)
-
-The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment.
 
 ## Technical Requirements
 
