@@ -63,11 +63,11 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * [2.0.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) and [2.0.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) (July 3, 2019)
   * Core OS, and security updates
   * VirtualBox 6.0.8 guest additions
-* [2.0.14 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.tar.gz) and [2.0.14 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.14.iso) (February 16, 2019)
+* 2.0.14 VM and ISO (February 16, 2019)
   * HWE updates via Ubuntu, kernel to 4.18
   * Core OS, and security updates
   * VirtualBox 6.0.4 guest additions
-* [2.0.12 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.tar.gz) and [2.0.12 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.12.iso) (December 29, 2018)
+* 2.0.12 VM and ISO (December 29, 2018)
   * Reverted nsrllookup to compatible version
   * Kernel, core OS, and security updates
   * VirtualBox 6.0.0 guest additions
