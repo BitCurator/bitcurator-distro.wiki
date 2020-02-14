@@ -28,7 +28,7 @@ The Quickstart Guide includes detailed instructions to assist you in setting up 
 
 ## Technical Requirements
 
-**BitCurator should run on any hardware capable of running recent versions of Ubuntu. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (7th gen or better) or AMD Ryzen 2700 (or better) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
+**The BitCurator environment will run on any hardware capable of running Ubuntu 18.04LTS. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (7th gen or better) or AMD Ryzen 2700 (or better) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
 
 The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Reducing the amount of RAM and number of processor cores to run the VM on older hardware may be possible, but is **not recommended**.
 
