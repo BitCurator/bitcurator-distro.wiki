@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-[**BitCurator Virtual Machine 2.2.2**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.2.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.2.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.2.4**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz.sha256)
 
 The VM will autologin by default when started. The default user and password are both **bcadmin**.
 
@@ -42,6 +42,10 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * Coming soon...
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.4 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
+  * Hardware compatibility updates and bugfixes via Ubuntu 18.04.4LTS
+  * Added hashrat
+
 * [2.2.2 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.2.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 9, 2020)
   * Install logging improvements, bitcurator-install.log moved to /var/log
   * Fixed TSK to a release for stability
