@@ -97,9 +97,9 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
 
-**Ubuntu 16.04LTS (Xenial) based releases: [legacy]**
+**Ubuntu 16.04LTS (Xenial) based releases: [deprecated / unsupported / no longer distributed]**
 
-* [1.8.26 VM](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.tar.gz) and [1.8.26 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-1.8.26.iso) (June 2, 2018)
+* 1.8.26 VM and ISO (June 2, 2018)
 * 1.8.22 VM and ISO (April 15, 2018)
 * 1.8.16 VM and ISO (January 26, 2018)
   * BitCurator reporting tool fix to eliminate "endless spinning" when processing disk images containing files with unrecognized Unicode characters
@@ -147,7 +147,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * FIDO updated to 1.3.4
   * Updated VirtualBox Guest Additions to most recent (5.1.0)
 
-**Ubuntu 16.04LTS (Xenial) based testing/pre-releases:**
+**Ubuntu 16.04LTS (Xenial) based testing/pre-releases: [deprecated / unsupported / no longer distributed]**
 
 * 1.7.16 VM and ISO (July 5th, 2016)
 * 1.7.14 VM and ISO (June 23rd, 2016)
@@ -157,7 +157,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 1.7.2-Beta VM and ISO (April 11th, 2016)
 * 1.7.0-Beta VM and ISO (April 5th, 2016)
 
-**Ubuntu 14.04LTS (Trusty) based releases: [No longer supported or distributed]**
+**Ubuntu 14.04LTS (Trusty) based releases: [deprecated / unsupported / no longer distributed]**
 
 * 1.6.22 VM and ISO (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
