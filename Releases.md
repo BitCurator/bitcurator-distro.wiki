@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-[**BitCurator Virtual Machine 2.2.4**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz.sha256)
+[**BitCurator Virtual Machine 2.2.6**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.6.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.6.tar.gz.sha256)
 
 The VM will autologin by default when started. The default user and password are both **bcadmin**.
 
@@ -42,6 +42,10 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * Coming soon...
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.6 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.6.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
+  * Hardware compatibility updates and bugfixes via Ubuntu 18.04.4LTS
+  * Removed some unused materials
+
 * [2.2.4 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
   * Hardware compatibility updates and bugfixes via Ubuntu 18.04.4LTS
   * Added hashrat
@@ -64,7 +68,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * PyICU now installed via pip3
   * Now log version info of git-retrieved software during install (see https://github.com/BitCurator/bitcurator-distro-bootstrap/issues/2)
 
-* [2.0.16 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.tar.gz) and [2.0.16 ISO](http://distro.ibiblio.org/bitcurator/BitCurator-2.0.16.iso) (July 3, 2019)
+* 2.0.16 VM and ISO (July 3, 2019)
   * Core OS, and security updates
   * VirtualBox 6.0.8 guest additions
 * 2.0.14 VM and ISO (February 16, 2019)
