@@ -1,18 +1,24 @@
-**Looking for upcoming releases or older versions? Scroll down to "Release Notes" for all available releases**. If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
+**Looking for past releases? Scroll down to "Release Notes" for all available versions**. If you can't find the information about the BitCurator software you need on this page, contact us via the [BitCurator Users Group](//groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
 
 ## [Current Release](#current-release)
+
+The current release is **2.2.12**.
+
+You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
+
+[**BitCurator Distro Installer**](https://github.com/bitcurator/bitcurator-distro-installer) 
+
+Our latest installer conveniently configures any stock Ubuntu 18.04LTS install, with any requested user, to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
+
+***
+
+## [Pre-Built VirtualBox VM](#prebuilt-vm)
+
+Pre-built virtual machines are available for some past releases. The most recent VM can be downloaded using the following link: 
 
 [**BitCurator Virtual Machine 2.2.8**](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.8.tar.gz) [[**SHA256**]](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.8.tar.gz.sha256)
 
 The VM will autologin by default when started. The default user and password are both **bcadmin**.
-
-***
-
-If you wish to install BitCurator directly onto a host machine, follow the instructions in the README at the link below:
-
-[**BitCurator Distro Installer**](https://github.com/bitcurator/bitcurator-distro-installer) 
-
-Our latest installer conveniently configures any stock Ubuntu 18.04LTS install, with any requested user, to operate as a BitCurator environment. Need help installing Ubuntu first? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
 
 ***
 
@@ -39,6 +45,15 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. 2.2.0 and later releases are not distributed as an ISO; they can be installed using the installer linked in each release below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.12 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (March 31, 2021)
+  * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
+  * Fixed an issue with pytsk install, now uses PyPI package
+  * Updated Sleuthkit (4.10.2)
+
+* [2.2.10 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (September 11, 2020)
+  * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
+  * Updated Sleuthkit (4.10.0) and regripper
+
 * [2.2.8 VM](http://distro.ibiblio.org/bitcurator/BitCurator-2.2.8.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (May 26, 2020)
   * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
   * Reinstated DKMS package
