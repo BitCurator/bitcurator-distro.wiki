@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The current release is **2.2.12**.
+The current release is **2.2.14**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
@@ -45,6 +45,10 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. 2.2.0 and later releases are not distributed as an ISO; they can be installed using the installer linked in each release below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.14 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (July 20, 2021)
+  * Fixed install procedure for bulk extractor
+  * Updated siegfried install to point to new repo
+
 * [2.2.12 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (March 31, 2021)
   * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
   * Fixed an issue with pytsk install, now uses PyPI package
