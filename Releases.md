@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The current release is **2.2.14**.
+The current release is **2.2.16**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
@@ -34,7 +34,7 @@ The Quickstart Guide includes detailed instructions to assist you in setting up 
 
 ## Technical Requirements
 
-**The BitCurator environment will run on any hardware capable of running Ubuntu 18.04LTS. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (7th gen or better) or AMD Ryzen 2700 (or better) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
+**The BitCurator environment will run on any hardware capable of running Ubuntu 18.04LTS. Using BitCurator in a production environment? Digital forensics tools are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (8th gen or newer) or AMD Ryzen 7 (3rd gen or newer) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
 
 The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Reducing the amount of RAM and number of processor cores to run the VM on older hardware may be possible, but is **not recommended**.
 
@@ -45,6 +45,9 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. 2.2.0 and later releases are not distributed as an ISO; they can be installed using the installer linked in each release below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+* [2.2.16 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (August 10, 2021)
+  * Package install fixes
+
 * [2.2.14 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (July 20, 2021)
   * Fixed install procedure for bulk extractor
   * Updated siegfried install to point to new repo
