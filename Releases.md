@@ -42,7 +42,7 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 
 ## [Release Notes](#release-notes)
 
-Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. 2.2.0 and later releases are not distributed as an ISO; they can be installed using the installer linked in each release below.
+Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Some releases are not distributed as an ISO, but any release can be installed using the installer linked in each section below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 * [2.2.16 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (August 10, 2021)
