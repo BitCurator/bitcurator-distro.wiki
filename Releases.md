@@ -32,13 +32,20 @@ The Quickstart Guide includes detailed instructions to assist you in setting up 
 
 [**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (legacy)
 
-## Technical Requirements
+## [Technical Requirements](#technical-requirements)
 
 **The BitCurator environment will run on any hardware capable of running Ubuntu 18.04LTS. Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (8th gen or newer) or AMD Ryzen 7 (3rd gen or newer) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
 
 The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Reducing the amount of RAM and number of processor cores to run the VM on older hardware may be possible, but is **not recommended**.
 
 For large disk images, data-intensive tasks, and workflows that require the use of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
+
+## [Support and End of Life](#support-eol)
+
+BitCurator tracks the lifecycle of Ubuntu LTS releases. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
+
+* BitCurator 1.x (Ubuntu 16.04LTS-based) releases reached end of life on April 30, 2021.
+* BitCurator 2.x (Ubuntu 18.04LTS-based) releases will reach end of life on April 30, 2023.
 
 ## [Release Notes](#release-notes)
 
