@@ -65,7 +65,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * Sleuthkit to 4.11.0
   * Fixed a recent matplotlib install dependency issue
 
-* [2.2.16 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.16.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (August 10, 2021)
+* [2.2.16 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (August 10, 2021)
   * Package install fixes
 
 * [2.2.14 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (July 20, 2021)
@@ -81,25 +81,25 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
   * Updated Sleuthkit (4.10.0) and regripper
 
-* [2.2.8 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.8.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (May 26, 2020)
+* [2.2.8 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (May 26, 2020)
   * Hardware compatibility updates and bugfixes via latest Ubuntu kernel and package updates
   * Reinstated DKMS package
 
-* [2.2.6 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.6.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
+* [2.2.6 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
   * Hardware compatibility updates and bugfixes via Ubuntu 18.04.4LTS
   * Removed some unused materials
 
-* [2.2.4 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.4.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
+* [2.2.4 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 14, 2020)
   * Hardware compatibility updates and bugfixes via Ubuntu 18.04.4LTS
   * Added hashrat
 
-* [2.2.2 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.2.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 9, 2020)
+* [2.2.2 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 9, 2020)
   * Install logging improvements, bitcurator-install.log moved to /var/log
   * Fixed TSK to a release for stability
   * Reinstated ficlam support materials not included in TSK releases
   * Package cleanup
 
-* [2.2.0 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.0.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 5, 2020)
+* [2.2.0 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (Feb 5, 2020)
   * Core OS and security updates
   * VirtualBox 6.1.2 guest additions in VM
   * First release of new installer; BitCurator no longer distributed as ISO respin
