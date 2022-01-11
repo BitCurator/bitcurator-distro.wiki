@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The current release is **2.2.22**.
+The current release is **2.2.20**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
@@ -52,10 +52,6 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. BitCurator-specific inst
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Some releases are not distributed as an ISO, but any release can be installed using the installer linked in each section below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
-* [2.2.22 Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 10, 2022)
-  * Fixed a bug in fmount
-  * Ubuntu kernel and security updates
-
 * [2.2.20 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.20.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (November 23, 2021)
   * Sleuthkit to 4.11.1
   * Ubuntu kernel and security updates
