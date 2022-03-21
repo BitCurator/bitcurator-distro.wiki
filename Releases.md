@@ -52,7 +52,7 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. BitCurator-specific inst
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Some releases are not distributed as an ISO, but any release can be installed using the installer linked in each section below.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
-* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2021)
+* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
   * Fixed a mount handling bug in fmount
   * Updated source checkouts for lightgrep and dumpfloppy
   * Ubuntu kernel and security updates
