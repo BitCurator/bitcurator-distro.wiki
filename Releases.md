@@ -28,10 +28,6 @@ The VM will autologin by default when started. The default user and password are
 
 The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment.
 
-[**BitCurator 2.0.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.pdf) (legacy)
-
-[**BitCurator 1.8.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart.pdf) (legacy)
-
 ## [Technical Requirements](#technical-requirements)
 
 **The BitCurator environment will run on any hardware capable of running Ubuntu 18.04LTS. Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (8th gen or newer) or AMD Ryzen 7 (3rd gen or newer) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
