@@ -30,7 +30,7 @@ The Quickstart Guide includes detailed instructions to assist you in setting up 
 
 ## [Technical Requirements](#technical-requirements)
 
-**The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (8th gen or newer) or AMD Ryzen 7 (3rd gen or newer) processor, minimum 16GB RAM, and a solid-state drive (SSD) for the main OS.**
+**The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (11th gen or newer) or AMD Ryzen 7 (5th gen or newer) processor, 32GB RAM, and the primary OS installed on an NVMe SSD.**
 
 The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Reducing the amount of RAM and number of processor cores to run the VM on older hardware may be possible, but is **not recommended**.
 
@@ -40,6 +40,7 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 
 BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
 
+* BitCurator 3.x (when installed on Ubuntu 20.04LTS): End of life on April 30, 2025
 * BitCurator 2.x (Ubuntu 18.04LTS-based) releases: End of life on April 30, 2023.
 * BitCurator 1.x (Ubuntu 16.04LTS-based) releases: End of life on April 30, 2021.
 
