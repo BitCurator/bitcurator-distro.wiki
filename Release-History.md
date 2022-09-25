@@ -3,6 +3,10 @@
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+* [4.1.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.1.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Reinstated ewftools apt package
+  * Updates for nsrllookup build/install support
+
 * [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
 
 **Ubuntu 20.04LTS (Focal) based releases:**
