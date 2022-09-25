@@ -14,11 +14,9 @@ Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04L
 
 ## [Pre-Built VirtualBox VM](#prebuilt-vm)
 
-Pre-built virtual machines are available for some past releases. The most recent VM can be downloaded using the following link: 
+Pre-built virtual machines are available for some past releases. Note that VMs may not always be available for the current release. VMs for some recent releases can be downloaded using the links in the "Release Notes" section below. 
 
-[**BitCurator Virtual Machine 2.2.24**](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) [[**SHA256**]](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz.sha256)
-
-The VM will autologin by default when started. The default user and password are both **bcadmin**.
+VMs will autologin by default when started. The default user and password are both **bcadmin**.
 
 ***
 
