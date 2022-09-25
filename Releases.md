@@ -2,13 +2,13 @@
 
 ## [Current Release](#current-release)
 
-The current release is **2.2.24**.
+The current release is **4.0.0**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
-[**BitCurator Distro Installer**](https://github.com/bitcurator/bitcurator-distro-installer) 
+[**BitCurator Distro**](https://github.com/bitcurator/bitcurator-salt) 
 
-Our latest installer conveniently configures any stock Ubuntu 18.04LTS install, with any requested user, to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
+Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
 
 ***
 
@@ -40,7 +40,8 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 
 BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
 
-* BitCurator 3.x (when installed on Ubuntu 20.04LTS): End of life on April 30, 2025
+* BitCurator 4.x (when deployed on Ubuntu 22.04LTS): End of life on April 30, 2027
+* BitCurator 3.x (when deployed on Ubuntu 20.04LTS): End of life on April 30, 2025
 * BitCurator 2.x (Ubuntu 18.04LTS-based) releases: End of life on April 30, 2023.
 * BitCurator 1.x (Ubuntu 16.04LTS-based) releases: End of life on April 30, 2021.
 
@@ -48,8 +49,14 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. Some releases are not distributed as an ISO, but any release can be installed using the installer linked in each section below.
 
+**Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:
+* [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+
+**Ubuntu 20.04LTS (Focal) based releases:**
+* Interim (3.0.0 and 3.0.1 releases) not currently linked. Additional information on request.
+
 **Ubuntu 18.04LTS (Bionic) based releases:**
-* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
+* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) [[**SHA256**]](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz.sha256) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
   * Fixed a mount handling bug in fmount
   * Updated source checkouts for lightgrep and dumpfloppy
   * Ubuntu kernel and security updates
