@@ -22,15 +22,17 @@ VMs will autologin by default when started. The default user and password are bo
 
 ## [Quickstart Guide](#quickstart-guide)
 
+[**BitCurator 4.0.0 Quickstart Guide**]((http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v4.0.0.pdf)
+
+The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
+
 [**BitCurator 2.2.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (current)
 
-The Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment.
+The legacy Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment. Please note that the BitCurator 2.x branch is no longer actively maintained.
 
 ## [Technical Requirements](#technical-requirements)
 
 **The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (11th gen or newer) or AMD Ryzen 7 (5th gen or newer) processor, 32GB RAM, and the primary OS installed on an NVMe SSD.**
-
-The BitCurator VirtualBox image is distributed with a configuration file set to two processor cores and 4GB RAM. Reducing the amount of RAM and number of processor cores to run the VM on older hardware may be possible, but is **not recommended**.
 
 For large disk images, data-intensive tasks, and workflows that require the use of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
 
