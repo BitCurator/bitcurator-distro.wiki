@@ -2,11 +2,11 @@
 
 ## [Current Release](#current-release)
 
-The current release is **4.0.0**.
+The current release is **4.1.0**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
-[**BitCurator Distro**](https://github.com/bitcurator/bitcurator-salt) 
+[**BitCurator Install States**](https://github.com/bitcurator/bitcurator-salt) 
 
 Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
 
@@ -22,7 +22,7 @@ VMs will autologin by default when started. The default user and password are bo
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 4.0.0 Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v4.0.0.pdf) (current)
+[**BitCurator 4.x.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v4.0.0.pdf) (current)
 
 The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
 
@@ -50,6 +50,11 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+
+* [4.1.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.1.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Reinstated ewftools apt package
+  * Updates for nsrllookup build/install support
+
 * [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
 
 **Ubuntu 20.04LTS (Focal) based releases:**
