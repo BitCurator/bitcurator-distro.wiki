@@ -22,11 +22,11 @@ VMs will autologin by default when started. The default user and password are bo
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 4.0.0 Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v4.0.0.pdf)
+[**BitCurator 4.0.0 Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v4.0.0.pdf) (current)
 
 The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
 
-[**BitCurator 2.2.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (current)
+[**BitCurator 2.2.x Quickstart Guide**](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (legacy)
 
 The legacy Quickstart Guide includes detailed instructions to assist you in setting up the VM (and/or installing the environment on a dedicated host) and help you get started with common tools in the environment. Please note that the BitCurator 2.x branch is no longer actively maintained.
 
