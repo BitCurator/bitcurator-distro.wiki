@@ -2,11 +2,11 @@
 
 ## [Current Release](#current-release)
 
-The current release is **4.1.0**.
+The current release is **4.2.0**.
 
 You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
 
-[**BitCurator Install States**](https://github.com/bitcurator/bitcurator-salt) 
+[**BitCurator Saltstack Repository**](https://github.com/bitcurator/bitcurator-salt) 
 
 Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
 
@@ -50,6 +50,11 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+
+* [4.2.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.0) (September 26, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Updated BitCurator Mounter and Policyapp scripts
+  * Updated identify_filenames.py for compatibility
+  * Theme configuration and terminal theme updated
 
 * [4.1.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.1.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Reinstated ewftools apt package
