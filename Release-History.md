@@ -3,6 +3,16 @@
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+* [4.2.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.1) (October 6, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Theme and terminal color palettes updated
+  * Desktop icon adjustments for consistency between 20.04 and 22.04 deployments
+  * Removed some outdated docs
+
+* [4.2.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.0) (September 26, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Updated BitCurator Mounter and Policyapp scripts
+  * Updated identify_filenames.py for compatibility
+  * Theme configuration and terminal theme updated
+
 * [4.1.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.1.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Reinstated ewftools apt package
   * Updates for nsrllookup build/install support
