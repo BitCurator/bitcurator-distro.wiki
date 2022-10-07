@@ -65,21 +65,3 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * Updates for nsrllookup build/install support
 
 * [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-
-**Ubuntu 20.04LTS (Focal) based releases:**
-* Interim (3.0.0 and 3.0.1 releases) not currently linked. Additional information on request.
-
-**Ubuntu 18.04LTS (Bionic) based releases:**
-* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) [[**SHA256**]](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz.sha256) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
-  * Fixed a mount handling bug in fmount
-  * Updated source checkouts for lightgrep and dumpfloppy
-  * Ubuntu kernel and security updates
-
-* [2.2.20 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.20.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (November 23, 2021)
-  * Sleuthkit to 4.11.1
-  * Ubuntu kernel and security updates
-
-* [2.2.18 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.18.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (November 3, 2021)
-  * Default user part of vboxsf group again in pre-built VM
-  * Sleuthkit to 4.11.0
-  * Fixed a recent matplotlib install dependency issue
