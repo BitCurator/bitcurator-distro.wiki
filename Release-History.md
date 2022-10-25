@@ -23,16 +23,19 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * Interim (3.0.0 and 3.0.1 releases) not currently linked. Additional information on request.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
+
+*Note: As of October 2022, the Installer at https://github.com/bitcurator/bitcurator-distro-installer is no longer maintained, and may produce broken releases. You may still download the VM for the most recent release until April 2023.
+
 * [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) [[**SHA256**]](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz.sha256) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
   * Fixed a mount handling bug in fmount
   * Updated source checkouts for lightgrep and dumpfloppy
   * Ubuntu kernel and security updates
 
-* [2.2.20 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.20.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (November 23, 2021)
+* 2.2.20 Installer (November 23, 2021)
   * Sleuthkit to 4.11.1
   * Ubuntu kernel and security updates
 
-* [2.2.18 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.18.tar.gz) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (November 3, 2021)
+* 2.2.18 Installer (November 3, 2021)
   * Default user part of vboxsf group again in pre-built VM
   * Sleuthkit to 4.11.0
   * Fixed a recent matplotlib install dependency issue
