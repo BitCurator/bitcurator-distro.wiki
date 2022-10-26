@@ -4,11 +4,17 @@
 
 The current release is **4.3.0**.
 
-You can install BitCurator on a dedicated host by following the instructions in the README at the link below:
+You can try BitCurator in VirtualBox using our pre-built Virtual Appliance (OVA 1.0) file:
+
+[**Download the BitCurator 4.3.0 virtual appliance**](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova)[SHA256](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova.sha256)
+
+You can install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
 [**Install BitCurator using our latest Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
 
-Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial.
+Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
+
+You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quickstart Guide, below.
 
 ***
 
