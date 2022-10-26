@@ -6,7 +6,7 @@ The current release is **4.3.0**.
 
 You can try BitCurator in VirtualBox using our pre-built Virtual Appliance (OVA 1.0) file:
 
-[**Download the BitCurator 4.3.0 virtual appliance**](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova)[SHA256](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova.sha256)
+[**Download the BitCurator 4.3.0 virtual appliance**](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova.sha256)
 
 You can install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
