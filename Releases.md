@@ -48,7 +48,7 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
-* [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) Check back soon for updated virtual appliance link. (November 4, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+* [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) (November 4, 2022). Check back soon for updated virtual appliance link. See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes the user/group issue identified in https://github.com/BitCurator/bitcurator-salt/issues/25
   * Adds a workflow to monitor updates for bulk-reviewer
   * Updates repo configs in preparation for the deprecation of apt-key
