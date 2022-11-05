@@ -10,7 +10,7 @@ You can try BitCurator in VirtualBox using our pre-built Virtual Appliance (OVF 
 
 You can install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
-[**Install BitCurator using our latest Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
+[**Install BitCurator using our Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
 
 Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
 
