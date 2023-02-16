@@ -2,11 +2,11 @@
 
 ## [Current Release](#current-release)
 
-The current release is **4.4.0**.
+The current release is **4.4.1**.
 
 You can try BitCurator in VirtualBox using our pre-built Virtual Appliance (OVF 1.0) file:
 
-[**Download the BitCurator 4.4.0 virtual appliance**](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova.sha256)
+[**Download the BitCurator 4.4.1 virtual appliance**](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova.sha256)
 
 You can install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
@@ -48,6 +48,10 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+* [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) and [4.4.1 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova.sha256) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Fixes the Kitware key issue identified in https://github.com/BitCurator/bitcurator-salt/issues/29
+  * Use xdg-user-dir to determine Desktop path, see https://github.com/BitCurator/bitcurator-salt/pull/28
+
 * [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) and [4.4.0 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova.sha256) (November 4, 2022).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes the user/group issue identified in https://github.com/BitCurator/bitcurator-salt/issues/25
   * Adds a workflow to monitor updates for bulk-reviewer
