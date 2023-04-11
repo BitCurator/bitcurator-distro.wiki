@@ -38,10 +38,10 @@ For large disk images, data-intensive tasks, and workflows that require the use 
 
 BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
 
-* BitCurator 4.x (when deployed on Ubuntu 22.04LTS): End of life on April 30, 2027
-* BitCurator 3.x (when deployed on Ubuntu 20.04LTS): End of life on April 30, 2025
-* BitCurator 2.x (Ubuntu 18.04LTS-based) releases: End of life on April 30, 2023.
-* BitCurator 1.x (Ubuntu 16.04LTS-based) releases: End of life on April 30, 2021.
+* BitCurator 4.x (when deployed on Ubuntu 22.04LTS): End of life on April 20, 2027
+* BitCurator 3.x (when deployed on Ubuntu 20.04LTS): End of life on April 20, 2025
+* ~~BitCurator 2.x (Ubuntu 18.04LTS-based) releases: End of life on April 20, 2023.~~
+* ~~BitCurator 1.x (Ubuntu 16.04LTS-based) releases: End of life on April 20, 2021.~~
 
 ## [Release Notes](#release-notes)
 
