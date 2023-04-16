@@ -27,14 +27,12 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 
 * [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
 
-**Ubuntu 20.04LTS (Focal) based releases:**
-* Interim (3.0.0 and 3.0.1 releases) not currently linked. Additional information on request.
 
 **Ubuntu 18.04LTS (Bionic) based releases:**
 
-*Note: As of October 2022, the Installer at https://github.com/bitcurator/bitcurator-distro-installer is no longer maintained, and may produce broken releases. You may still download the VM for the most recent release until April 2023.
+*Note: As of April 2023, the BitCurator 2.x releases are end-of-life and no longer linked here.
 
-* [2.2.24 VM](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz) [[**SHA256**]](https://distro.ibiblio.org/bitcurator/BitCurator-2.2.24.tar.gz.sha256) and [Installer](https://github.com/bitcurator/bitcurator-distro-installer) (January 11, 2022)
+* 2.2.24 VM and Installer (January 11, 2022)
   * Fixed a mount handling bug in fmount
   * Updated source checkouts for lightgrep and dumpfloppy
   * Ubuntu kernel and security updates
