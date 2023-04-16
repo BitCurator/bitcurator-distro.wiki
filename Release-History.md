@@ -28,9 +28,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
 
 
-**Ubuntu 18.04LTS (Bionic) based releases:**
-
-*Note: As of April 2023, the BitCurator 2.x releases are end-of-life and no longer linked here.
+**Ubuntu 18.04LTS (Bionic) based releases: [End-of-life / No Longer Distributed]**
 
 * 2.2.24 VM and Installer (January 11, 2022)
   * Fixed a mount handling bug in fmount
@@ -125,7 +123,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 2.0.0-RC2 VM and ISO (June 20, 2018)
 * 2.0.0-RC1 VM and ISO (June 18, 2018)
 
-**Ubuntu 16.04LTS (Xenial) based releases: [deprecated / unsupported / no longer distributed]**
+**Ubuntu 16.04LTS (Xenial) based releases: [End-of-life / No Longer Distributed]**
 
 * 1.8.26 VM and ISO (June 2, 2018)
 * 1.8.22 VM and ISO (April 15, 2018)
@@ -175,7 +173,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * FIDO updated to 1.3.4
   * Updated VirtualBox Guest Additions to most recent (5.1.0)
 
-**Ubuntu 16.04LTS (Xenial) based testing/pre-releases: [deprecated / unsupported / no longer distributed]**
+**Ubuntu 16.04LTS (Xenial) based testing/pre-releases: [End-of-life / No Longer Distributed]**
 
 * 1.7.16 VM and ISO (July 5th, 2016)
 * 1.7.14 VM and ISO (June 23rd, 2016)
@@ -185,7 +183,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 1.7.2-Beta VM and ISO (April 11th, 2016)
 * 1.7.0-Beta VM and ISO (April 5th, 2016)
 
-**Ubuntu 14.04LTS (Trusty) based releases: [deprecated / unsupported / no longer distributed]**
+**Ubuntu 14.04LTS (Trusty) based releases: [End-of-life / No Longer Distributed]**
 
 * 1.6.22 VM and ISO (July 5th, 2016)
 * 1.6.18 VM and ISO (June 23rd, 2016)
@@ -259,7 +257,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 0.9.6 VM and ISO (May 17, 2014)
 * 0.9.4 VM and ISO (May 15, 2014)
 
-**Ubuntu 12.04LTS (Precise) based releases: [No longer available / supported]**
+**Ubuntu 12.04LTS (Precise) based releases: [End-of-life / No Longer Distributed]**
 
 * 0.8.4 VM and ISO (April 17, 2014) 
 * 0.8.0 VM and ISO (March 19, 2014) 
@@ -282,5 +280,3 @@ Past releases of the virtual machine and installation ISO are listed here, with 
 * 0.2.4 VM and ISO (May 10, 2013)
 * 0.2.3 VM and ISO (March 22, 2013)
 * 0.2.2 VM and ISO (March 19, 2013)
-
-(Pre-0.2.2 releases not shown)
