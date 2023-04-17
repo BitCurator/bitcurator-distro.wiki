@@ -8,7 +8,7 @@ Past releases of the virtual machine and installation ISO are listed here, with 
   * Adds a workflow to monitor updates for bulk-reviewer
   * Updates repo configs in preparation for the deprecation of apt-key
 
-* [4.3.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.3.0) and [4.3.0 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.3.0.ova.sha256) (October 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+* [4.3.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.3.0) (October 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Added Bulk Reviewer as a default tool in the environment
 
 * [4.2.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.1) (October 6, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
