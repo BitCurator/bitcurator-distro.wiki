@@ -24,10 +24,6 @@ You can also find detailed installation instructions on both the installation pr
 
 The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
 
-Quickstart Guides are also available for some of our legacy releases. Please note that legacy releases are not actively maintained.
-
-* [BitCurator 2.2.x Quickstart Guide](http://distro.ibiblio.org/bitcurator/docs/BitCurator-Quickstart-v2.2.pdf) (legacy)
-
 ## [Technical Requirements](#technical-requirements)
 
 **The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (11th gen or newer) or AMD Ryzen 7 (5th gen or newer) processor, 32GB RAM, and the primary OS installed on an NVMe SSD.**
