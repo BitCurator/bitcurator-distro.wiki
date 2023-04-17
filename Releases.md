@@ -41,33 +41,17 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 
 ## [Release Notes](#release-notes)
 
-Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on past releases and changes over time.
+Recent releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on most past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
 * [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) and [4.4.1 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova.sha256) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes the Kitware key issue identified in https://github.com/BitCurator/bitcurator-salt/issues/29
   * Use xdg-user-dir to determine Desktop path, see https://github.com/BitCurator/bitcurator-salt/pull/28
 
-* [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) and [4.4.0 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.0.ova.sha256) (November 4, 2022).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+* [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) (November 4, 2022).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes the user/group issue identified in https://github.com/BitCurator/bitcurator-salt/issues/25
   * Adds a workflow to monitor updates for bulk-reviewer
   * Updates repo configs in preparation for the deprecation of apt-key
 
 * [4.3.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.3.0) (October 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Added Bulk Reviewer as a default tool in the environment
-
-* [4.2.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.1) (October 6, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Theme and terminal color palettes updated
-  * Desktop icon adjustments for consistency between 20.04 and 22.04 deployments
-  * Removed some outdated docs
-
-* [4.2.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.2.0) (September 26, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Updated BitCurator Mounter and Policyapp scripts
-  * Updated identify_filenames.py for compatibility
-  * Theme configuration and terminal theme updated
-
-* [4.1.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.1.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Reinstated ewftools apt package
-  * Updates for nsrllookup build/install support
-
-* [4.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.0.0) (September 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
