@@ -8,7 +8,7 @@ Install BitCurator on a dedicated host or in your own VM by following the instru
 
 [**Install BitCurator using our Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
 
-Our latest installer conveniently configures any stock Ubuntu 22.04LTS or 20.04LTS install to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
+Our installer configures any stock Ubuntu 22.04LTS or 20.04LTS OS to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
 
 You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quickstart Guide, below.
 
@@ -22,7 +22,7 @@ The Quickstart Guide includes instructions to assist you in deploying BitCurator
 
 ## [Technical Requirements](#technical-requirements)
 
-**The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Using BitCurator in a production environment? Many of the tools included with BitCurator are computationally intensive. We recommend running BitCurator on a machine with an Intel Core i7 (11th gen or newer) or AMD Ryzen 7 (5th gen or newer) processor, 32GB RAM, and the primary OS installed on an NVMe SSD.**
+**The BitCurator environment will run on most modern Intel- or AMD-based hardware. BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). Many of the included tools are computationally intensive. For production environments, we recommend running BitCurator on a machine with at least an Intel Core i7 (11th gen or newer) or AMD Ryzen 7 (Zen 3 or newer) processor, 32GB RAM, and the primary OS installed on an NVMe SSD.**
 
 For large disk images, data-intensive tasks, and workflows that require the use of hardware write-blockers, the environment should be installed on the host machine as a dedicated operating system.
 
