@@ -3,7 +3,7 @@
 Past releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
-* [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) and [4.4.1 Virtual Appliance](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova) [(SHA256)](https://distro.ibiblio.org/bitcurator/BitCurator-4.4.1.ova.sha256) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+* [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes the Kitware key issue identified in https://github.com/BitCurator/bitcurator-salt/issues/29
   * Use xdg-user-dir to determine Desktop path, see https://github.com/BitCurator/bitcurator-salt/pull/28
 
