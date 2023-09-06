@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The current release is **4.4.2**.
+The current release is **4.4.3**.
 
 Install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
@@ -38,7 +38,10 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 Recent releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on most past releases and changes over time.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
-* [4.4.2](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.2) (August 4, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+* [4.4.3](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.3) (September 6, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Update the Nautilus Scripts to utilize mate-search-tool instead of gnome-search-tool
+
+* [4.4.2](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.2) (August 4, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Updated the repository signature for Siegfried
 
 * [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
