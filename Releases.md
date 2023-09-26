@@ -35,23 +35,4 @@ BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a l
 
 ## [Release Notes](#release-notes)
 
-Recent releases of the virtual machine and installation ISO are listed here, with abbreviated release notes for major milestones. See the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page for notes on most past releases and changes over time.
-
-**Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
-* [4.4.3](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.3) (September 6, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Update the Nautilus Scripts to utilize mate-search-tool instead of gnome-search-tool
-
-* [4.4.2](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.2) (August 4, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Updated the repository signature for Siegfried
-
-* [4.4.1](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.1) (February 16, 2023).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Fixes the Kitware key issue identified in https://github.com/BitCurator/bitcurator-salt/issues/29
-  * Use xdg-user-dir to determine Desktop path, see https://github.com/BitCurator/bitcurator-salt/pull/28
-
-* [4.4.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.4.0) (November 4, 2022).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Fixes the user/group issue identified in https://github.com/BitCurator/bitcurator-salt/issues/25
-  * Adds a workflow to monitor updates for bulk-reviewer
-  * Updates repo configs in preparation for the deprecation of apt-key
-
-* [4.3.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/v4.3.0) (October 25, 2022). See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
-  * Added Bulk Reviewer as a default tool in the environment
+Abbreviated release notes for major milestones can be found on the the [Release History](https://github.com/BitCurator/bitcurator-distro/wiki/Release-History) page.
