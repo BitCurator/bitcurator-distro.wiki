@@ -71,15 +71,15 @@ Note that installation options have changed in VirtualBox 7.x and later. In the 
 
 [[/images/quickstart/image3.png|Naming the Virtual Machine]]
 
-Click Next, and on the following screen select **at least 8GB RAM and 2 processor cores**:
+Click **Next**, and on the following screen select **at least 8GB RAM and 2 processor cores**:
 
 [[/images/quickstart/image4.png|Virtualized Hardware Settings]]
 
-Click Next and set the size of the virtual disk. **We recommend at least 128GB**:
+Click **Next** and set the size of the virtual disk. **We recommend at least 128GB**:
 
 [[/images/quickstart/image5.png|Setting a disk size for the VM]]
 
-Click Next, and review the details:
+Click **Next**, and review the details:
 
 [[/images/quickstart/image6.png|VM summary details]]
 
@@ -230,7 +230,7 @@ For some releases of BitCurator, a preconfigured Virtual Appliance (`.ova`) file
 
 [[/images/quickstart/image9.png|Importing the Virtual Appliance]]
 
-Click on the folder icon, navigate to the location of your downloaded file, select it, and then click Next.
+Click on the folder icon, navigate to the location of your downloaded file, select it, and then click **Next**.
 
 Importing the appliance may take several minutes. Once the import has been completed, you may wish to check the Settings for the machine. By default, it is configured with 4GB RAM and 2 Processor Cores. We recommend increasing this to at least 8GB and 4 Processor cores, if your hardware is capable.
 
