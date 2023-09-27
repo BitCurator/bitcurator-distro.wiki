@@ -16,7 +16,7 @@ This is the release management wiki for the **BitCurator Environment**. It conta
 
 # License(s)
 
-The BitCurator logo, BitCurator project documentation, and other non-software products of BitCurator contributors are subject to the the Creative Commons Attribution 4.0 Generic license (CC By 4.0). See individual repositories for software licenses.
+The BitCurator logo, BitCurator project documentation, and other non-software products of BitCurator contributors are subject to the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC By 4.0). See individual repositories for software licenses.
 
 # Development Team and Support
 
