@@ -1,6 +1,6 @@
 [[/images/quickstart/image1.png]]
 
-Installation, Configuration, and Usage Guide for Release(s) 4.x.x
+**Installation, Configuration, and Usage Guide for Release(s): 4.x.x**
 
 # Sections
 
