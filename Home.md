@@ -2,7 +2,10 @@
 
 The **BitCurator Environment** is a Ubuntu-derived Linux distribution geared towards the needs of archivists and librarians. It includes a suite of open source digital forensics and data analysis tools to help collecting institutions process born-digital materials.
 
-This is the release management wiki for the **BitCurator Environment**. You can find more detailed information on installing and using the BitCurator environment on the [Confluence wiki hosted by Educopia](https://confluence.educopia.org/display/BC).
+This is the release management wiki for the **BitCurator Environment**. It contains installation documentation and release information for the environment.
 
-Go to the [Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases) page to download the current release.
+* Visit the [BitCurator Quick Start Guide](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide) for detailed information on installing and getting started with the BitCurator Environment.
 
+* Visit the [Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases) page to see a list of current and past releases.
+
+* Visit our GitHub Pages site at [https://bitcurator.github.io/](https://bitcurator.github.io/) for general information on the history of the BitCurator environment, along with an overview of the repositories associated with various BitCurator tools.
