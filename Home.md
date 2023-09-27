@@ -9,3 +9,5 @@ This is the release management wiki for the **BitCurator Environment**. It conta
 * Visit the [Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases) page to see a list of current and past releases.
 
 * Visit our GitHub Pages site at [https://bitcurator.github.io/](https://bitcurator.github.io/) for general information on the history of the BitCurator environment, along with an overview of the repositories associated with various BitCurator tools.
+
+* Ask the community a question, or peruse past discussions on our User Forum at [https://groups.google.com/g/bitcurator-users](https://groups.google.com/g/bitcurator-users).
