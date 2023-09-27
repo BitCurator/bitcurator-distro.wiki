@@ -16,7 +16,7 @@ You can also find detailed installation instructions on both the installation pr
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 4.x.x Quickstart Guide**](https://bitcurator.github.io/docs/BitCurator-Quickstart-v4.x.x.pdf) **(current)**
+[**BitCurator 4.x.x Quickstart Guide**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide) **(current)**
 
 The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
 
