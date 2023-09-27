@@ -1,8 +1,6 @@
 [[/images/quickstart/image1.png]]
 
-Last updated: September 26, 2023
-
-Release(s): 4.3.0 and later
+Installation, Configuration, and Usage Guide for Release(s) 4.x.x
 
 # Sections
 
