@@ -58,9 +58,9 @@ Configure your Ubuntu installation as desired. To (optionally) reproduce the def
 
 When installation is completed, reboot and log in. 
 
-If you are installing Ubuntu 22.04LTS as the host operating system on a dedicated machine, continue by following the instructions in the section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts). 
+If you have installed Ubuntu 22.04LTS as the **host operating system on a dedicated machine**, skip ahead to the instructions in the section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts). 
 
-If you are installing Ubuntu 22.04LTS in clean VirtualBox VM, see the section [Important Notes for VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations).
+If you have installed Ubuntu 22.04LTS in **new VirtualBox VM**, review the instructions in section [Important Notes for VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations).
 
 ## Important Notes For VirtualBox VM Installations
 
