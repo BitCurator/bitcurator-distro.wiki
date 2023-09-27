@@ -53,8 +53,7 @@ _Note: An internet connection is required during all stages of the installation.
 
 ## Install Ubuntu 22.04LTS
 
-Download the latest 64-bit Ubuntu 22.04 desktop image from https://releases.ubuntu.com/22.04/ and install on your local machine or in a VM.
-Configure your Ubuntu installation as desired. To (optionally) reproduce the default configuration of BitCurator, when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. In the examples used in this document, our password will be the same our username, `bcadmin`.
+Download the latest 64-bit Ubuntu 22.04 desktop image from https://releases.ubuntu.com/22.04/ and install on your local machine or in a VM. To (optionally) replicate the default configuration of BitCurator, when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. In the examples used in this document, our password will be the same our username, `bcadmin`.
 
 If you are installing Ubuntu 22.04LTS as the **host operating system on a dedicated machine**, skip ahead to the instructions in the section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts). 
 
