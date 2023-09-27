@@ -430,7 +430,7 @@ When the scan has completed, a new page will appear showing a navigable list of 
 
 BitCurator 4.x.x releases include **bulk_extractor** (version 2). The bulk_extractor tool “scans any kind of input (disk images, files, directories of files, etc) and extracts structured information such as email addresses, credit card numbers, JPEGs and JSON snippets without parsing the file system or file system structures. The results are stored in text files that are easily inspected, searched, or used as inputs for other forensic processing” (https://github.com/simsong/bulk_extractor/blob/main/README.md).
 
-Note: The 2.x releases of bulk_extractor do not include the BEViewer GUI front end.
+_Note: The 2.x releases of bulk_extractor do not include the BEViewer GUI front end._
 
 In this example, we will use the bulk_extractor CLI to analyze the EWF disk image (`SampleData.E01`) we created in an earlier step. Click on the Applications menu in the top left, navigate to the Forensics and Reporting submenu, and click bulk_extractor.
 
