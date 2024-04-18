@@ -89,8 +89,15 @@ In Settings, you will need to make several modifications:
 
 With the machine selected, click Start, and proceed with the Ubuntu installation as normal.
 
-Once you have completed installing Ubuntu in a VirtualBox virtual machine, it’s a good time to **install the VirtualBox guest additions**, since both media automounts and software autorun will be disabled after deploying the BitCurator install script in the next section.
-With the machine powered up and logged in, select Insert Guest Additions CD Image from the Devices menu:
+Once you have completed installing Ubuntu in a VirtualBox virtual machine, it’s a good time to **install the VirtualBox guest additions**, since both media automounts and software autorun will be disabled after deploying the BitCurator install script in the next section. First, you must install some package so that the guest additions can be built as a kernel module. Open a terminal and run the following commands:
+
+```
+sudo apt-get update && sudo apt-get upgrade -y
+sudo apt-get install build-essential gcc make perl dkms
+sudo reboot
+```
+
+Once the machine has rebooted, log in and select **Insert Guest Additions CD Image** from the Devices menu:
 
 [[/images/quickstart/image8.png|Inserting the Guest Additions CD Image]]
 
