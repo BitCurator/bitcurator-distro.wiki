@@ -3,6 +3,9 @@
 Releases of the BitCurator environment are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
+* [4.4.5](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.5) (June 21, 2024).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * Fixes a repo key issue per PR https://github.com/BitCurator/bitcurator-salt/pull/46
+
 * [4.4.4](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.4.4) (February 7, 2024).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
   * Fixes package issues identified in https://github.com/BitCurator/bitcurator-salt/issues/43
 
