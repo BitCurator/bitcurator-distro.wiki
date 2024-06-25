@@ -266,13 +266,16 @@ The Forensics and Reporting submenu lists forensics and forensics-adjacent tools
 
 * **BitCurator Mounter**: A lightweight GUI tool to assist with mounting and unmounting devices.
 * **Brunnhilde**: A tool to generate aggregate reports of files in a directory or disk image based on input from Richard Lehane's [Siegfried](http://www.itforarchivists.com/siegfried). Can optionally analyze content using bulk_extractor.
-* **Bulk Reviewer**: A tool to scan disk images and assist in the review of bulk_extractor reports.
 * **bulk_extractor**: A tool to scan disk images and directories for PII and other features.
+* **Bulk Reviewer**: A tool to scan disk images and assist in the review of bulk_extractor reports.
+* **Deark**: A utility for file format and metadata analysis, data extraction, decompression, and image format decoding.
 * **DiskType**: A tool to detect the content format of a disk or disk image. It knows about common file systems, partition tables, and boot codes.
 * **md5deep**: a set of programs to compute [MD5](https://md5deep.sourceforge.net/#md5), [SHA-1](https://md5deep.sourceforge.net/#sha1), [SHA-256](https://md5deep.sourceforge.net/#sha256) and other digests
 * **nsrllookup**: Query NSRL’s MD5 hashes of known pieces of software.
 * **PhotoRec**: File data recovery software designed to recover lost files including video, documents and archives from media.
 * **RegRipper**: Extract the contents of Windows registry backups.
+* **Siegfried**: Signature-based file format identification.
+* **SSDeep**: Fuzzy hashing tool.
 * **TestDisk**: Data recovery software, companion to PhotoRec.
 
 [[/images/quickstart/image13.png|Packaging and Transfer menu]]
@@ -288,7 +291,12 @@ The Additional Tools submenu includes a selection of extra tools that may be use
 
 * **Antiword**: Extract the contents of legacy Word (binary) documents.
 * **Bless Hex Editor** and **GHex**: Hex editors to inspect and edit hexadecimal representations of files and devices.
+* **ClamTK**: Frontend for the included clamav.
+* **FIDO**: File format identification.
 * **Fiwalk**: Command line tool to process disk images using Sleuthkit. Outputs machine-readable metadata in Digital Forensics XML.
+* **GHex**: Hex editor.
+* **GTKHash**: GUI hashing tool.
+* **Hashrat**: Command-line hashing tool.
 * **HFSExplorer**: A tool to read and export files from Apple HFS file systems.
 * **ClamTk**: A GUI front end for the scriptable Clam Antivirus software.
 * **FIDO Format Identification**: The FIDO (Format Identification of Digital Objects) command line tool. Uses the PRONOM file format and container descriptions.
