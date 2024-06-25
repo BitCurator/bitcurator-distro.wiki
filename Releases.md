@@ -2,7 +2,7 @@
 
 ## [Current Release](#current-release)
 
-The current release is **4.4.5**.
+The current release is **4.5.0**.
 
 Install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
