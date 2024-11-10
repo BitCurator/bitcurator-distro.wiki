@@ -24,7 +24,7 @@ The Quickstart Guide includes instructions to assist you in deploying BitCurator
 
 ## [System Requirements](#system-requirements)
 
-**The BitCurator environment will run on most modern Intel- or AMD-based hardware that meets Ubuntu's minimum system requirements (https://help.ubuntu.com/community/Installation/SystemRequirements). BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). 
+The BitCurator environment will run on most modern Intel- or AMD-based hardware that meets Ubuntu's minimum system requirements (https://help.ubuntu.com/community/Installation/SystemRequirements). BitCurator cannot currently be deployed on Apple hardware using Apple silicon (M1 or later). 
 
 Many of the included tools are computationally intensive. For large disk images, data-intensive tasks, and workflows that require the use of hardware write-blockers, the environment should be installed on a host machine as a dedicated operating system, rather than as a VM.
 
