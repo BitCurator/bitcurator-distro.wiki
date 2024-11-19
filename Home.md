@@ -6,7 +6,7 @@ The **BitCurator Environment** is a Ubuntu-derived Linux distribution geared tow
 
 This is the release management wiki for the **BitCurator Environment**. It contains installation documentation, release notes, and information on technical requirements for the environment.
 
-* Visit the [BitCurator Quick Start Guide](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide) for detailed instructions on installing and getting started with the BitCurator Environment.
+* Visit the [BitCurator Quick Start Guide](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide) for detailed instructions on installing and getting started with the BitCurator Environment. The Quick Start page will always apply to the current major release of BitCurator. Previous releases can be located in the sidebar of this page, and include the text *(#.X.X)* denoting which major version they apply to.
 
 * Visit the [Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases) page to see a list of current and past releases.
 
