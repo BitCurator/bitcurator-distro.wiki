@@ -18,9 +18,11 @@ You can also find detailed installation instructions on both the installation pr
 
 ## [Quickstart Guide](#quickstart-guide)
 
-[**BitCurator 4.x.x Quickstart Guide**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide)
+[**BitCurator Quickstart Guide (Current)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide)
 
-The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time.
+The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (24.04, 22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time. Quickstart Guides for earlier major releases of BitCurator are listed below:
+
+* [**BitCurator Quickstart Guide (4.x.x)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide-(4.x.x))
 
 ## [System Requirements](#system-requirements)
 
@@ -32,7 +34,7 @@ Many of the included tools are computationally intensive. For large disk images,
 
 BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
 
-* BitCurator 4.x (when deployed on Ubuntu 24.04LTS): End of life on April 20, 2029
+* BitCurator 5.x (when deployed on Ubuntu 24.04LTS): End of life on April 20, 2029
 * BitCurator 4.x (when deployed on Ubuntu 22.04LTS): End of life on April 20, 2027
 * BitCurator 3.x (when deployed on Ubuntu 20.04LTS): End of life on April 20, 2025
 
