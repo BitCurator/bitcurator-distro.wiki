@@ -12,17 +12,17 @@ Install BitCurator on a dedicated host or in your own VM by following the instru
 
 Our installer configures any stock Ubuntu 24.04LTS, 22.04LTS, or 20.04LTS OS to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
 
-You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quickstart Guide, below.
+You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quick Start Guide, below.
 
 ***
 
-## [Quickstart Guide](#quickstart-guide)
+## [Quick Start Guide](#quick-start-guide)
 
-[**BitCurator Quickstart Guide (Current)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide)
+[**BitCurator Quick Start Guide (Current)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide)
 
-The Quickstart Guide includes instructions to assist you in deploying BitCurator to a current (24.04, 22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time. Quickstart Guides for earlier major releases of BitCurator are listed below:
+The Quick Start Guide includes instructions to assist you in deploying BitCurator to a current (24.04, 22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time. Quick Start Guides for earlier major releases of BitCurator are listed below:
 
-* [**BitCurator Quickstart Guide (4.x.x)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide-(4.x.x))
+* [**BitCurator Quick Start Guide (4.x.x)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide-(4.x.x))
 
 ## [System Requirements](#system-requirements)
 
