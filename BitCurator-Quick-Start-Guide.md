@@ -58,11 +58,11 @@ Note that installation options have changed in VirtualBox 7.x and later. In the 
 
 [[/images/quickstart/image3.png|Naming the Virtual Machine]]
 
-Click **Next**, and on the following screen select **at least 8GB RAM and 2 processor cores**:
+Click on the **Hardware** tab in the list, and in the drop-down select **at least 8GB RAM and 2 processor cores**:
 
 [[/images/quickstart/image4.png|Virtualized Hardware Settings]]
 
-Click **Next** and set the size of the virtual disk. **We recommend at least 128GB**:
+Click the **Hard Disk** tab in the list, and set the size of the virtual disk. **We recommend at least 128GB**:
 
 [[/images/quickstart/image5.png|Setting a disk size for the VM]]
 
