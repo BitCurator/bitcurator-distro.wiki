@@ -30,11 +30,7 @@ Many of the included tools are computationally intensive. For large disk images,
 
 ## [Support and End of Life](#support-eol)
 
-BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are community supported; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
-
-* BitCurator 5.x (when deployed on Ubuntu 24.04LTS): End of life on April 20, 2029
-* BitCurator 4.x (when deployed on Ubuntu 22.04LTS): End of life on April 20, 2027
-* BitCurator 3.x (when deployed on Ubuntu 20.04LTS): End of life on April 20, 2025
+BitCurator tracks the lifecycle of Ubuntu LTS releases. Each LTS release has a lifespan of five years, after which security and package updates are no longer available for the core operating system. BitCurator-specific installers and tools are volunteer maintained; additional details on support mechanisms can be found on the BitCurator Consortium (https://bitcuratorconsortium.org/) site.
 
 ## [Release Notes](#release-notes)
 
