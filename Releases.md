@@ -8,7 +8,7 @@ Install BitCurator on a dedicated host or in your own VM by following the instru
 
 [**Install BitCurator using our Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
 
-Our installer configures any stock Ubuntu 24.04LTS, 22.04LTS, or 20.04LTS OS to operate as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
+Our installer modifies any clean install of **Ubuntu 24.04LTS**, **22.04LTS**, or **20.04LTS** to function as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
 
 You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quick Start Guide, below.
 
