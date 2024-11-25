@@ -47,6 +47,8 @@ _Note: An internet connection is required during all stages of the installation.
 
 Download the latest 64-bit Ubuntu 24.04 desktop image from https://releases.ubuntu.com/noble/.
 
+_Note: BitCurator may also be deployed on Ubuntu 22.04LTS or 20.04LTS. The instructions provided here will also work for installations in those LTS releases.
+
 **If you are installing Ubuntu 24.04LTS as the host operating system on a dedicated machine**, you will need to write the downloaded ISO image to a bootable USB drive. Instructions for doing this on various platforms can be found at [https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu). During installation, you may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and follow the instructions in section [Install BitCurator in Ubuntu 24.04LTS](#install-bitcurator-in-ubuntu-2404lts). 
 
 **If you are installing Ubuntu 24.04LTS in new VirtualBox VM**, review the instructions in section [Important Notes for VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations). You may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and continue with the instructions in section [Install BitCurator in Ubuntu 24.04LTS](#install-bitcurator-in-ubuntu-2404lts).
