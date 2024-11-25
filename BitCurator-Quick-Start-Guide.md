@@ -66,11 +66,7 @@ Click **Next** and set the size of the virtual disk. **We recommend at least 128
 
 [[/images/quickstart/image5.png|Setting a disk size for the VM]]
 
-Click **Next**, and review the details:
-
-[[/images/quickstart/image6.png|VM summary details]]
-
-Now, click **Finish**, and you will be returned to the main management interface. With your new image selected, click Settings:
+Now, click **Finish**, and you will be returned to the main management interface. With your new Virtual Machine image selected in the left hand panel, click Settings:
 
 [[/images/quickstart/image7.png|Additional VM settings]]
 
