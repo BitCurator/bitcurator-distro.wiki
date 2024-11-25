@@ -2,9 +2,7 @@
 
 ## [Current Release](#current-release)
 
-**NOTICE: Due to a recent repository migration of the 3rd party configuration tooling used by BitCurator, install attempts will fail. We are working quickly to address the problem, and expect to have a new installer and updated release available soon.**
-
-The current release is **4.5.0**.
+The current release is **5.0.0**.
 
 Install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
