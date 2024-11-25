@@ -1,22 +1,18 @@
 [[/images/quickstart/image1.png]]
 
-**Installation, Configuration, and Usage Guide for Release(s): 4.x.x**
+**Installation, Configuration, and Usage Guide for Release(s): 5.x.x**
 
 # Sections
 
 [Getting Started](#getting-started)
 
-[Install Option 1: Deploy on a Clean Ubuntu Host or VM](#install-option-1-deploy-on-a-clean-ubuntu-host-or-vm)
+[Install on a Clean Ubuntu Host or VM](#install-on-a-clean-ubuntu-host-or-vm)
 
-* [Install Ubuntu 22.04LTS](#install-ubuntu-2204lts)
+* [Install Ubuntu 24.04LTS](#install-ubuntu-2404lts)
 
 * [Important Notes For VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations)
 
-* [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts)
-
-[Install Option 2: Import a BitCurator Virtual Appliance in VirtualBox](#install-option-2-import-a-bitcurator-virtual-appliance-in-virtualbox)
-
-* [Importing the BitCurator Virtual Appliance](#importing-the-bitcurator-virtual-appliance)
+* [Install BitCurator in Ubuntu 24.04LTS](#install-bitcurator-in-ubuntu-2404lts)
 
 [Working in the BitCurator Environment](#working-in-the-bitcurator-environment)
 
@@ -38,26 +34,22 @@
 
 # Getting Started
 
-Use the links to the relevant sections below to begin installing BitCurator on a fresh host, or import a prebuilt Virtual Appliance.
+Use the links to the relevant sections below to begin installing BitCurator on a dedicated machine or VM.
 If you wish to see a list of the most recent releases (along with release notes), you can also visit [https://github.com/BitCurator/bitcurator-distro/wiki/Releases](https://github.com/BitCurator/bitcurator-distro/wiki/Releases).
 
 _Note: BitCurator must be deployed on an x86/amd64 version of Ubuntu. Currently, it is not possible to use the Virtual Appliance or deploy it on systems with ARM processors (including Apple M1)._
 
-**Installation Option 1:** If you wish to build the environment from scratch on your own physical host or VM, follow the instructions for **Installation Option 1** beginning in the section [Install Ubuntu 22.04LTS](#install-ubuntu-2204lts).
-
 _Note: An internet connection is required during all stages of the installation._
 
-**Installation Option 2:** Virtual Appliances **may** be available for one or more recent releases. If you have downloaded one of these preconfigured Virtual Appliance files, follow the instructions for **Installation Option 2** in the section [Importing the BitCurator Virtual Appliance](#importing-the-bitcurator-virtual-appliance).
+# Install on a Clean Ubuntu Host or VM
 
-# Install Option 1: Deploy on a Clean Ubuntu Host or VM
+## Install Ubuntu 24.04LTS
 
-## Install Ubuntu 22.04LTS
+Download the latest 64-bit Ubuntu 24.04 desktop image from https://releases.ubuntu.com/noble/.
 
-Download the latest 64-bit Ubuntu 22.04 desktop image from https://releases.ubuntu.com/22.04/.
+**If you are installing Ubuntu 24.04LTS as the host operating system on a dedicated machine**, you will need to write the downloaded ISO image to a bootable USB drive. Instructions for doing this on various platforms can be found at [https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu). During installation, you may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and follow the instructions in section [Install BitCurator in Ubuntu 24.04LTS](#install-bitcurator-in-ubuntu-2404lts). 
 
-**If you are installing Ubuntu 22.04LTS as the host operating system on a dedicated machine**, you will need to write the downloaded ISO image to a bootable USB drive. Instructions for doing this on various platforms can be found at [https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu). During installation, you may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and follow the instructions in section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts). 
-
-**If you are installing Ubuntu 22.04LTS in new VirtualBox VM**, review the instructions in section [Important Notes for VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations). You may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and continue with the instructions in section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts).
+**If you are installing Ubuntu 24.04LTS in new VirtualBox VM**, review the instructions in section [Important Notes for VirtualBox VM Installations](#important-notes-for-virtualbox-vm-installations). You may (optionally) replicate the default user and machine name for BitCurator: when prompted use `BitCurator` for **Your name**, `bitcurator` for **Your computer’s name**, and `bcadmin` for **Pick a username**. Enter a strong password of your choice. When the installation is complete, reboot, log in, and continue with the instructions in section [Install BitCurator in Ubuntu 22.04LTS](#install-bitcurator-in-ubuntu-2204lts).
 
 ## Important Notes For VirtualBox VM Installations
 
@@ -143,11 +135,11 @@ sudo apt-get install gnupg curl git -y
 
 BitCurator uses a standalone command-line tool for installation and upgrade. First, open a terminal and download the latest release of the tool with the following command:
 
-`wget https://github.com/BitCurator/bitcurator-cli/releases/download/v1.0.0/bitcurator-cli-linux`
+`wget https://github.com/BitCurator/bitcurator-cli/releases/download/v2.0.0/bitcurator-cli-linux`
 
 Verify that the SHA-256 has of the downloaded file matches the value below:
 
-`5acab7abcafa24864d49e4872f8e2b562c16bf4842256ad3f994aae8d0df77c1`
+`f739a25e8a0a5648aacce5792ee0c4b8d24044947b7c6d75c010f28251846c21`
 
 You can generate the hash of your downloaded file with:
 
@@ -223,20 +215,6 @@ After the reboot, you will be automatically logged in if you selected “Automat
   3. Select the user account that you want to set the log in behavior for at startup.
   4. Press **Unlock** in the top right corner and type in your password when prompted.
   5. Switch the **Automatic Login** switch to **on** or **off**, depending on the desired behavior.
-
-# Install Option 2: Import a BitCurator Virtual Appliance in VirtualBox
-
-## Importing the BitCurator Virtual Appliance
-
-For some releases of BitCurator, a preconfigured Virtual Appliance (`.ova`) file may be available. Virtual Appliance files can be quickly imported into VirtualBox with minimal additional configuration. Visit https://github.com/BitCurator/bitcurator-distro/wiki/Releases to see if a Virtual Appliance is available for one or more recent releases. To import, start VirtualBox on your host and select Import Appliance in the File menu.
-
-[[/images/quickstart/image9.png|Importing the Virtual Appliance]]
-
-Click on the folder icon, navigate to the location of your downloaded file, select it, and then click **Next**.
-
-Importing the appliance may take several minutes. Once the import has been completed, you may wish to check the Settings for the machine. By default, it is configured with 4GB RAM and 2 Processor Cores. We recommend increasing this to at least 8GB and 4 Processor cores, if your hardware is capable.
-
-Start the machine and continue with the section Working in the BitCurator Environment.
 
 # Working in the BitCurator Environment
 
