@@ -355,9 +355,15 @@ If you run the previous ls command again, you’ll see that the file owner and g
 
 The BitCurator environment includes many different tools to interact with disk images. For raw (`.dd` or `.raw`) and Expert Witness Format (`.E01`) images that contain filesystems readable by the underlying Ubuntu OS, BitCurator includes some convenience scripts to automatically mount those filesystems.
 
-[[/images/quickstart/image24.png|Accessing the script to mount a disk image]]
+[[/images/quickstart/image24a.png|Accessing the script to mount a disk image]]
 
-In the file manager dialog, right click on the SampleData.E01 image we created, select Scripts, and then select Disk Image Mount. This script serves as a wrapper for libewf and some mounting tools to attempt to automatically mount any identified file systems. If such a filesystem is found, you will see it appear as a mountable device in the list on the left.
+In the file manager dialog, right click on the SampleData.E01 image we created, select Scripts, and then select Mount Disk Image (imount). This script serves as a wrapper for imagemounter, a tool that will attempt to automatically mount any identified file systems. 
+
+[[/images/quickstart/image24b.png|Feedback from the script to mount a disk image]]
+
+A pop-up window will appear showing the commands that imount has attempted to use to mount the image. If an exception occurs, no mount will occur. If such a filesystem is found, you will see it appear as a mountable device in the location bar of the window. Click OK to proceed.
+
+_Note: Previous versions of BitCurator used the *fmount* tool for the Disk Image Mount and Unmount menu items. These can still be found in the Legacy Mounter submenu under scripts when right-clicking on an image file._
 
 [[/images/quickstart/image25.png|Viewing the contents of a mounted image]]
 
