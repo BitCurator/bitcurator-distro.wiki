@@ -2,7 +2,7 @@
 
 **Installation, Configuration, and Usage Guide for Release(s): 4.x.x**
 
-_**Note: This guide is for legacy reference only. In particular, the version of the bitcurator-cli installer referenced in this guide (1.0.0) does not function correctly due to changes in 3rd party services.**_
+_**Note: This guide is for legacy reference only. In particular, the version of the bitcurator-cli installer referenced in this guide (1.0.0) does not function correctly due to changes in 3rd party services.**_ To continue using and upgrading BitCurator 4.x.x releases, please download and install bitcurator-cli 2.0.0.
 
 # Sections
 
