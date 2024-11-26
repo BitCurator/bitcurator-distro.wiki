@@ -2,6 +2,8 @@
 
 **Installation, Configuration, and Usage Guide for Release(s): 4.x.x**
 
+_**Note: This guide is for legacy reference only. In particular, the version of the bitcurator-cli installer referenced in this guide (1.0.0) does not function correctly due to changes in 3rd party services.**
+
 # Sections
 
 [Getting Started](#getting-started)
