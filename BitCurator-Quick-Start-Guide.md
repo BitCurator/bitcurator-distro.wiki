@@ -220,7 +220,7 @@ The BitCurator Environment includes various customizations and tools to assist i
 
 [[/images/quickstart/image10.png|BitCurator desktop after boot]]
 
-In previous releases, tools to support a variety of workflows were organized into folders on the desktop. In BitCurator 4.x, these tools are organized in submenus under the Applications menu in the top left (to the right of the Activities menu).
+In previous releases, tools to support a variety of workflows were organized into folders on the desktop. In BitCurator 5.x, these tools are organized in submenus under the Applications menu in the top left (to the right of the Activities menu).
 
 [[/images/quickstart/image11.png|Imaging and Recovery menu]]
 
@@ -407,7 +407,7 @@ Consult the [Brunnhilde documentation](https://github.com/tw4l/brunnhilde/blob/m
 
 # Scanning Disk Images and Directories with Bulk Reviewer
 
-BitCurator 4.x.x releases include **Bulk Reviewer** (version 0.3.1). Bulk Reviewer “is an Electron desktop application that aids in identification, review, and removal of sensitive files in directories and disk images. Bulk Reviewer scans directories and disk images for personally identifiable information (PII) and other sensitive information using [bulk_extractor](https://github.com/simsong/bulk_extractor), a best-in-class digital forensics tool.”
+BitCurator 5.x.x releases include **Bulk Reviewer** (version 0.3.1). Bulk Reviewer “is an Electron desktop application that aids in identification, review, and removal of sensitive files in directories and disk images. Bulk Reviewer scans directories and disk images for personally identifiable information (PII) and other sensitive information using [bulk_extractor](https://github.com/simsong/bulk_extractor), a best-in-class digital forensics tool.”
 
 [[/images/quickstart/image28.png|The Bulk Reviewer interface]]
 
@@ -425,7 +425,7 @@ When the scan has completed, a new page will appear showing a navigable list of 
 
 # Scanning Disk Images, Files, and Directories with bulk_extractor
 
-BitCurator 4.x.x releases include **bulk_extractor** (version 2). The bulk_extractor tool “scans any kind of input (disk images, files, directories of files, etc) and extracts structured information such as email addresses, credit card numbers, JPEGs and JSON snippets without parsing the file system or file system structures. The results are stored in text files that are easily inspected, searched, or used as inputs for other forensic processing” (https://github.com/simsong/bulk_extractor/blob/main/README.md).
+BitCurator 5.x.x releases include **bulk_extractor** (version 2). The bulk_extractor tool “scans any kind of input (disk images, files, directories of files, etc) and extracts structured information such as email addresses, credit card numbers, JPEGs and JSON snippets without parsing the file system or file system structures. The results are stored in text files that are easily inspected, searched, or used as inputs for other forensic processing” (https://github.com/simsong/bulk_extractor/blob/main/README.md).
 
 _Note: The 2.x releases of bulk_extractor do not include the BEViewer GUI front end._
 
@@ -467,7 +467,7 @@ Compare this to the equivalent report in beout, and you will see there are now t
 
 # Creating BagIt Packages for Secure Transfer with BagIt-Python
 
-BitCurator 4.x.x includes the latest release of bagit-python, a simple command line tool to create BagIt-style packages to facilitate data transfer.
+BitCurator 5.x.x includes the latest release of bagit-python, a simple command line tool to create BagIt-style packages to facilitate data transfer.
 
 To see the help options for bagit-python, click the Applications menu in the top left, navigate to Packaging and Transfer, and click Bagit-Python Library (BIL). A new terminal window will open:
 
