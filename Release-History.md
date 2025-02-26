@@ -3,7 +3,11 @@
 Releases of the BitCurator environment are listed here, with abbreviated release notes for major milestones.
 
 **Ubuntu 24.04LTS (Noble), 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
-* 5.0.0 Upcoming release, date TBD
+* [5.0.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/5.0.0) (November 25, 2024).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
+  * New installer to accommodate latest LTS release and SaltStack distribution changes
+  * Support for 24.04LTS
+  * Updated disk image automount scripts
+  * Various build and packaging fixes
 
 **Ubuntu 22.04LTS (Jammy) and 20.04LTS (Focal) combined releases:**
 * [4.5.0](https://github.com/BitCurator/bitcurator-salt/releases/tag/4.5.0) (June 24, 2024).  See README at https://github.com/bitcurator/bitcurator-salt for instructions on deploying release using bitcurator-cli.
