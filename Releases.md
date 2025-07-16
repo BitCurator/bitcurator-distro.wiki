@@ -2,13 +2,13 @@
 
 ## [Current Release](#current-release)
 
-The current release is **5.0.0**.
+The current release is **5.1.0**.
 
 Install BitCurator on a dedicated host or in your own VM by following the instructions in the README at the link below:
 
 [**Install BitCurator using our Saltstack repository**](https://github.com/bitcurator/bitcurator-salt) 
 
-Our installer modifies any clean install of **Ubuntu 24.04LTS**, **22.04LTS**, or **20.04LTS** to function as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
+Our installer modifies any clean install of **Ubuntu 24.04LTS** or **22.04LTS** to function as a BitCurator environment. Need help installing Ubuntu before getting started? You can find detailed instructions in the [**Install Ubuntu Desktop**](https://ubuntu.com/tutorials/tutorial-install-ubuntu-desktop#1-overview) tutorial. 
 
 You can also find detailed installation instructions on both the installation process and using the Virtual Appliance in our Quick Start Guide, below.
 
@@ -18,7 +18,7 @@ You can also find detailed installation instructions on both the installation pr
 
 [**BitCurator Quick Start Guide (Current)**](https://github.com/BitCurator/bitcurator-distro/wiki/BitCurator-Quick-Start-Guide)
 
-The Quick Start Guide includes instructions to assist you in deploying BitCurator to a current (24.04, 22.04 or 20.04) LTS release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time. Quick Start Guides for earlier major releases of BitCurator [available on the Release wiki](https://github.com/BitCurator/bitcurator-distro/wiki/).
+The Quick Start Guide includes instructions to assist you in deploying BitCurator to a current (24.04LTS or 22.04LTS) release of Ubuntu. This document is undergoing maintenance, and additional instruction on included tools will be added over time. Quick Start Guides for earlier major releases of BitCurator [available on the Release wiki](https://github.com/BitCurator/bitcurator-distro/wiki/).
 
 ## [System Requirements](#system-requirements)
 
