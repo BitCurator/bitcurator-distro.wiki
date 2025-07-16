@@ -164,22 +164,25 @@ The BitCurator installer provides several additional installation modes. To see 
 
 `bitcurator --help`
 
-You will be presented with the usage information:
+This will print a list showing the following options:
 
-```
+```shell
+$ bitcurator --help
+Usage:
 Usage:
   bitcurator [options] list-upgrades [--pre-release]
   bitcurator [options] install [--pre-release] [--version=<version>] [--mode=<mode>] [--user=<user>]
-  bitcurator [options] update
   bitcurator [options] upgrade [--pre-release] [--mode=<mode>] [--user=<user>]
+  bitcurator [options] results [--version=<version>]
   bitcurator [options] version
   bitcurator [options] debug
   bitcurator -h | --help | -v
+
 Options:
   --dev                 Developer Mode (do not use, dangerous, bypasses checks)
   --version=<version>   Specific version install [default: latest]
   --mode=<mode>         bitcurator installation mode (dedicated or addon, default: dedicated)
-  --user=<user>         User used for bitcurator configuration [default: bcadmin]
+  --user=<user>         User used for bitcurator configuration [default: kamwoods]
   --no-cache            Ignore the cache, always download the release files
   --verbose             Display verbose logging
 ```
@@ -196,9 +199,19 @@ If you wish to install BitCurator in addon mode (installing the tools, but leavi
 
 **3.1 What to do if something goes wrong**
 
-If you encounter an error, you may be able to identify the issue by reviewing the `saltstack.log` file under `/var/cache/bitcurator/cli` in the subdirectory that matches the BitCurator state-files version you're installing. Search for the log file for “`result: false`” messages and look at the surrounding 5 lines or the 8 lines above each message to see the state file that caused the issue. You can do this with:
+The ``bitcurator`` installer includes a ``results`` option that can assist in isolating packages that have failed to install. If you see an installation failure message, run the following command:
 
-`grep -i -C 5 'result: false' or grep -i -B 8 'result: false'`
+```shell
+sudo bitcurator results --version=X.X.X
+```
+
+where X.X.X is the number of the BitCurator release you have just installed (for example, 5.1.0). Creating a new issue in this GitHub repository (bitcurator-salt) and posting the output of this command is often the quickest way to get help and let us know something may need fixing.
+
+For the more adventurous, it may be possible to identify the issue by reviewing `saltstack.log` file under `/var/cache/bitcurator/cli/X.X.X`, where X.X.X is the release version you are installing. Search for the log file for `result: false` messages and look at the surrounding 5 lines or the 8 lines above each message to see the state file that caused the issue. You can do this with:
+
+```shell
+grep -i -C 5 'result: false' /var/cache/bitcurator/cli/<version>/saltstack.log or grep -i -B 8 'result: false' /var/cache/bitcurator/cli/<version>/saltstack.log
+```
 
 **4. Reboot**
 
@@ -233,8 +246,11 @@ The Imaging and Recovery submenu lists tools to assist in device imaging and rec
 * **dd**: dd copies input to output with a changeable I/O block size, while optionally performing conversions on the data. Can be used to create raw images of devices.
 * **ddrescue**: A data recovery tool with advanced features to assist in rescue of good data from devices with read errors.
 * **dumpfloppy**: A tool to read floppy disks in arbitrary formats supported by the PC floppy controller, and work with the resulting image files.
+* **dvdisaster**: A tool aimed to enhance data survivability on optical discs by creating error detection and correction data, which is used for data recovery.
 * **ewfacquire**: A utility to acquire media data from a source and store it in EWF format (Expert Witness Compression Format).
+* **GParted**: A graphical interface partition editor to manage disk partitions
 * **Guymager**: A GUI tool to create raw and EWF-packaged images from devices.
+* **xorriso**: A tool to create, load, manipulate and write ISO 9660 filesystem images with Rock Ridge extensions.
 
 [[/images/quickstart/image12.png|Forensics and Reporting menu]]
 
@@ -248,6 +264,7 @@ The Forensics and Reporting submenu lists forensics and forensics-adjacent tools
 * **DiskType**: A tool to detect the content format of a disk or disk image. It knows about common file systems, partition tables, and boot codes.
 * **fiwalk**: A program that processes a disk image using the SleuthKit library and outputs its results in Digital Forensics XML, the Attribute Relationship File Format (ARFF) format used by the Weka Datamining Toolkit, or an easy-to-read textual format.
 * **identify-filenames**: A postprocessing script for bulk_extractor that reads report files and produces annotated versions with the file that contains each feature (when present) identified.
+* **lightgrep**: A regex matching program for conducting searches against files
 * **md5deep**: a set of programs to compute [MD5](https://md5deep.sourceforge.net/#md5), [SHA-1](https://md5deep.sourceforge.net/#sha1), [SHA-256](https://md5deep.sourceforge.net/#sha256) and other digests
 * **nsrllookup**: Query NSRL’s MD5 hashes of known pieces of software.
 * **PhotoRec**: File data recovery software designed to recover lost files including video, documents and archives from media.
@@ -275,6 +292,8 @@ The Additional Tools submenu includes a selection of extra tools that may be use
 * **GTKHash**: GUI hashing tool.
 * **Hashrat**: Command-line hashing tool.
 * **HFSExplorer**: A tool to read and export files from Apple HFS file systems.
+* **JHOVE (GUI)**: File format identification, validation, and characterization (graphical interface)
+* **JHOVE (CLI)**: File format identification, validation, and characterization (command-line tool)
 * **nwipe**: Securely zero out (wipe) devices.
 * **readpst**: Tool for processing the contents of PST files.
 
