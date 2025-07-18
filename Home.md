@@ -2,7 +2,7 @@
 
 # About
 
-The **BitCurator Environment** is a Ubuntu-derived Linux distribution geared towards the needs of archivists and librarians. It includes a suite of open source digital forensics and data analysis tools to help collecting institutions process born-digital materials.
+The **BitCurator Environment** is a Ubuntu-based Linux distribution designed to support the needs of library, archive, and museum professionals processing born-digital materials. It includes a suite of open source disk imaging, digital forensics, and data analysis tools curated to support modern workflows.
 
 This is the release management wiki for the **BitCurator Environment**. It contains installation documentation, release notes, and information on technical requirements for the environment.
 
