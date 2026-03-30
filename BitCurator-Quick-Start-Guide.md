@@ -127,7 +127,7 @@ sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install gnupg curl git -y
 ```
 
-`gnupg` is required for the BitCurator installer to validate the signature of the BitCurrator configuration files during install. `curl` can be used when developing or testing state files. `git` is used to clone local GitHub repos, and can be used when testing state files from the [BitCurator SaltStack Repo](https://github.com/bitcurator/bitcurator-salt).
+`gnupg` is required for the BitCurator installer to validate the signature of the BitCurator configuration files during install. `curl` can be used when developing or testing state files. `git` is used to clone local GitHub repos, and can be used when testing state files from the [BitCurator SaltStack Repo](https://github.com/bitcurator/bitcurator-salt).
 
 **2. Download the BitCurator CLI installer**
 
@@ -182,7 +182,7 @@ Options:
   --dev                 Developer Mode (do not use, dangerous, bypasses checks)
   --version=<version>   Specific version install [default: latest]
   --mode=<mode>         bitcurator installation mode (dedicated or addon, default: dedicated)
-  --user=<user>         User used for bitcurator configuration [default: kamwoods]
+  --user=<user>         User used for bitcurator configuration [default: bcadmin]
   --no-cache            Ignore the cache, always download the release files
   --verbose             Display verbose logging
 ```
